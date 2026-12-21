@@ -154,6 +154,10 @@
   @media (max-width:600px) { header h1 { font-size:1.45rem; } .faner button { font-size:.78rem; padding:.3rem .6rem; } }
   @media print { .faner { display:none; } .fane[hidden] { display:block !important; } }
   /* Gass og CBRNE */
+  .kilde-tag.int { background:#ffedd5; color:#9a3412; }
+  .int-avvik { display:block; margin:.4rem 0 .8rem; padding:.45rem .7rem; border-left:4px solid #ea580c; background:#fff7ed; font-size:.88rem; border-radius:4px; }
+  .nyint { display:inline-block; background:#ea580c; color:#fff !important; font-size:.62rem; font-weight:700; line-height:1.2; padding:.05rem .35rem; border-radius:.6rem; vertical-align:middle; margin:0 .1rem; white-space:nowrap; }
+  a.fs-boks span.nyint { display:inline-block; margin-top:0; }
   @media (min-width:821px) { .fs-spor { grid-template-columns:repeat(3,1fr); } }
   a.fs-boks span.kilde-tag, a.fs-boks span span.kilde-tag { display:inline-block; margin-top:.15rem; }
   a.fs-slutt strong { display:block; margin-bottom:.2rem; }
@@ -186,7 +190,7 @@
 
 <div class="container">
 
-  <div class="obs"><strong>Slik leser du siden.</strong> Teksten bygger på St. Olavs EQS-prosedyrer for inhalasjonsskader (ID 26735, CO og cyanid) og inhalasjon av irriterende gasser (ID 28260), og på Helsedirektoratets nasjonale faglige retningslinje for CBRNE-hendelser med personskade (IS-2593). Hver påstand er merket med kilde. Metodebok-kapitlet «CBRNE-medisin (Hdir)» er kontrollert og er ordrett lik Hdir. Der den nasjonale retningslinjen avviker fra EQS, står det i en grønn boks merket <span class="kilde-tag mb">Ulikt i Hdir/Metodebok</span>. Punkter merket <span class="kilde-tag forslag">Forslag</span> er sammenstillinger eller litteratur som ikke står i EQS eller Hdir. <strong>Begge EQS-dokumentene har revisjonsfrist 23.03.2020 og er ikke revidert.</strong> Siden er et oppslagsverk og erstatter ikke EQS.</div>
+  <div class="obs"><strong>Slik leser du siden.</strong> Teksten bygger på St. Olavs EQS-prosedyrer for inhalasjonsskader (ID 26735, CO og cyanid) og inhalasjon av irriterende gasser (ID 28260), og på Helsedirektoratets nasjonale faglige retningslinje for CBRNE-hendelser med personskade (IS-2593). Hver påstand er merket med kilde. Metodebok-kapitlet «CBRNE-medisin (Hdir)» er kontrollert og er ordrett lik Hdir. Der den nasjonale retningslinjen avviker fra EQS, står det i en grønn boks merket <span class="kilde-tag mb">Ulikt i Hdir/Metodebok</span>. Der internasjonale retningslinjer og konsensus anbefaler noe annet eller mer enn EQS, står det i en <strong>oransje boks</strong> merket <span class="kilde-tag int">Ulikt internasjonalt</span>, og i flytskjemaet med <span class="nyint">Int.</span>. Disse punktene er ikke innført i EQS. Punkter merket <span class="kilde-tag forslag">Forslag</span> er sammenstillinger eller litteratur som ikke står i EQS eller Hdir. <strong>Begge EQS-dokumentene har revisjonsfrist 23.03.2020 og er ikke revidert.</strong> Siden er et oppslagsverk og erstatter ikke EQS.</div>
 
   <div class="kildebar">
     <span class="kb-tit">Kilder:</span>
@@ -195,6 +199,9 @@
     <a class="kb" href="https://www.helsedirektoratet.no/retningslinjer/handtering-av-cbrne-hendelser-med-personskade" target="_blank" rel="noopener">Hdir CBRNE-retningslinje</a>
     <a class="kb" href="https://metodebok.no/bok/cbrne/cbrne-medisin-(hdir)" target="_blank" rel="noopener">Metodebok: CBRNE-medisin</a>
     <a class="kb" href="https://www.helsebiblioteket.no/innhold/nasjonal-faglig-retningslinje/cbrne-hendelser-med-personskade" target="_blank" rel="noopener">Helsebiblioteket</a>
+    <a class="kb" href="https://doi.org/10.1186/s13054-023-04718-w" target="_blank" rel="noopener">Int. konsensus 2023 (Crit Care)</a>
+    <a class="kb" href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8607608" target="_blank" rel="noopener">S2k CO 2021</a>
+    <a class="kb" href="https://pubmed.ncbi.nlm.nih.gov/22828651/" target="_blank" rel="noopener">Eur. cyanidkonsensus</a>
   </div>
 
   <nav class="faner" role="tablist" aria-label="Kapitler">
@@ -228,7 +235,7 @@
     <div class="fs-pil">↓</div>
     <a class="fs-slutt" href="#brannroyk" data-gaa="brannroyk">
       <strong>3. Arteriell blodgass er obligat</strong><br>
-      COHb, laktat, pO<sub>2</sub>, pCO<sub>2</sub>, syre–base. Røntgen thorax. Anamnese: hva brant, lukket rom, varighet, bevissthetstap, hvilken gass. <span class="kilde-tag">EQS 26735</span>
+      COHb, laktat, pO<sub>2</sub>, pCO<sub>2</sub>, syre–base. Røntgen thorax. <span class="nyint">Int.</span> EKG og troponin ved mistanke om CO. Anamnese: hva brant, lukket rom, varighet, bevissthetstap, hvilken gass. <span class="kilde-tag">EQS 26735</span>
     </a>
     <div class="fs-pil">↓</div>
 
@@ -247,7 +254,7 @@
         <div class="fs-pil">↓</div>
         <a class="fs-boks" href="#brannroyk" data-gaa="brannroyk">
           <strong>Vurder trykkammer (HBO)</strong>
-          <span>Bevisstløshet, COHb &gt;25 %, gravid med COHb &gt;12 %. Diskuter med hyperbarvakt. <span class="kilde-tag">EQS 26735</span></span>
+          <span>Bevisstløshet, COHb &gt;25 %, gravid med COHb &gt;12 %. Diskuter med hyperbarvakt. <span class="nyint">Int.</span> Klinikk og tidsvindu (&lt;6 t) teller mer enn COHb. <span class="kilde-tag">EQS 26735</span></span>
         </a>
       </div>
 
@@ -259,7 +266,7 @@
         </a>
         <div class="fs-pil">↓</div>
         <a class="fs-boks" href="#brannroyk" data-gaa="brannroyk">
-          <strong>Laktat &gt;10 mmol/L</strong>
+          <strong>Laktat &gt;10 mmol/L <span class="nyint">Int. ≥8</span></strong>
           <span>Sterkt mistenkelig selv ved lett forhøyet COHb. Høy laktat i forhold til COHb: tenk cyanid. <span class="kilde-tag">EQS 26735</span> <span class="kilde-tag">Hdir 3.2.2</span></span>
         </a>
         <div class="fs-pil">↓</div>
@@ -282,7 +289,7 @@
         </a>
         <div class="fs-pil">↓</div>
         <a class="fs-boks" href="#irriterende" data-gaa="irriterende">
-          <strong>Bronkodilatator, O<sub>2</sub>, ev. steroider</strong>
+          <strong>Bronkodilatator, O<sub>2</sub>, ev. steroider <span class="nyint">Int.: ikke systemiske steroider</span></strong>
           <span>Halvsittende, hvile. Forsiktig med væske. Ikke diuretika ved lungeødem. <span class="kilde-tag">EQS 28260</span></span>
         </a>
       </div>
@@ -319,8 +326,9 @@
     <ul>
       <li>ABC og GCS. Sot i ansikt, munn- og nesehule, blemmer og sår (fotografer med samtykke). Respirasjon: besværet, obstruktiv, hoste med ekspektorat? Hudfarge og brannskader. <span class="kilde-tag">EQS 26735</span></li>
       <li><strong>Arteriell blodgass er obligat ved alle inhalasjonsskader:</strong> acidose (grad, type), COHb, pO<sub>2</sub>, pCO<sub>2</sub>, laktat. <span class="kilde-tag">EQS 26735</span></li>
-      <li>Pulsoksymetri skiller ikke COHb fra oksyhemoglobin og viser falskt normal metning. <span class="kilde-tag forslag">Forslag</span></li>
+      <li>Pulsoksymetri skiller ikke COHb fra oksyhemoglobin og viser falskt normal metning. Normal COHb eller pulsoksymetri utelukker ikke CO-forgiftning når anamnese og symptomer passer. <span class="kilde-tag int">S2k CO 2021</span></li>
       <li>Røntgen thorax (fortetninger, ødem, ARDS). Blodprøver er lite spesifikke akutt. <span class="kilde-tag">EQS 26735</span></li>
+      <li>Videolaryngoskopi, nasendoskopi og fiberbronkoskopi er egnet ved mistanke om inhalasjonsskade. Bronkoskopi er det nyttigste verktøyet for diagnose og prognose. Lungefunksjon brukes ikke i den første utredningen. <span class="kilde-tag int">Int. konsensus 2023</span></li>
     </ul>
 
     <h3>Generell behandling</h3>
@@ -335,11 +343,13 @@
       </tbody>
     </table></div>
     <p class="mb-avvik"><span class="kilde-tag mb">Ulikt i Hdir/Metodebok</span> Hdir sier at glukokortikoider gis «enkelte ganger ved alvorlige symptomer» [1C], uten dose. Ved etseskader etter peroralt inntak frarådes kortikosteroider [1B].</p>
+    <p class="int-avvik"><span class="kilde-tag int">Ulikt internasjonalt</span> <strong>Systemiske steroider og profylaktiske antibiotika frarådes</strong> ved inhalasjonsskade i internasjonal konsensus. <strong>Salbutamol</strong> er egnet ved moderat og alvorlig skade. <strong>Nebulisert heparin 5000 IE</strong> og <strong>N-acetylcystein</strong> kan brukes ved moderat og alvorlig skade, men er ikke nevnt i EQS eller Hdir. Gradering av skaden: se fanen Bronkoskopi. <span class="kilde-tag int">Int. konsensus 2023</span></p>
 
     <h3>Karbonmonoksid (CO)</h3>
     <p>Smak- og fargeløs, ikke-irriterende gass. CO binder hemoglobin langt sterkere enn O<sub>2</sub>, hemmer mitokondriene og gir direkte CNS-skade. Føtalt hemoglobin binder CO enda sterkere, så fosteret får høyere COHb enn mor. <span class="kilde-tag">EQS 26735</span> <span class="kilde-tag">Hdir 3.2.2</span></p>
     <p><strong>Klinikk:</strong> hodepine, svimmelhet, forvirring, uro, lett hyperventilering, brystsmerter. Deretter takykardi, dyspné, koma, arytmier og hjerteinfarkt. Blek eller svakt rødlig hud. <span class="kilde-tag">Hdir 3.2.2</span></p>
     <p><strong>Behandling:</strong> 100 % oksygen er viktigst. <span class="kilde-tag">EQS 26735</span> <span class="kilde-tag">Hdir 3.2.2 [1B]</span></p>
+    <p class="int-avvik"><span class="kilde-tag int">Ulikt internasjonalt</span> Den tyske S2k-retningslinjen anbefaler i tillegg: <strong>12-avlednings-EKG og troponin hos alle</strong> med mistenkt CO-forgiftning. O<sub>2</sub> gis til COHb er under 3 % og pasienten er symptomfri. CPAP 5–12 cmH<sub>2</sub>O på maske forkorter halveringstiden. Pasienter med symptomer legges alltid inn. Pasienter uten symptomer med COHb under 5 % (under 10 % hos røykere) trenger vanligvis ikke innleggelse. <span class="kilde-tag int">S2k CO 2021</span></p>
     <div class="info">
       <strong>Hyperbar oksygenbehandling (HBO).</strong> Lite dokumentert i akuttforløpet, men kan redusere nevrologiske senskader. Veiledende indikasjoner: <span class="kilde-tag">EQS 26735</span>
       <ul>
@@ -350,13 +360,16 @@
       Ved tvil: kontakt bakvakt lungemedisin og hyperbarvakt. Trykkammer for akuttbehandling finnes ved Haukeland universitetssykehus, Oslo universitetssykehus og Universitetssykehuset Nord-Norge. Kontakt alltid CBRNE-senteret (OUS) for råd. <span class="kilde-tag">Hdir 2.10.5 [1D]</span>
     </div>
     <p class="mb-avvik"><span class="kilde-tag mb">Ulikt i Hdir/Metodebok</span> EQS 26735 nevner Haukeland (Håkonsvern) og Ullevål (Forsvarets forskningsinstitutt, Kjeller). Hdir nevner OUS, Haukeland og UNN Tromsø, og anbefaler bare å «vurdere» trykkammer [1D] uten COHb-grenser.</p>
+    <p class="int-avvik"><span class="kilde-tag int">Ulikt internasjonalt</span> S2k bruker <strong>klinikk og tid</strong> i stedet for COHb-grenser. HBO ved vedvarende bevissthetsforstyrrelse, metabolsk acidose, respirasjonssvikt, iskemi i hjertet eller graviditet. <strong>Start innen 6 timer, ikke etter 24 timer</strong>, tre behandlinger innen 24 timer. Svakt evidensgrunnlag. <span class="kilde-tag int">S2k CO 2021</span> Ved brannskade med inhalasjonsskade frarådes overflytting fra brannskadesenter for å gi HBO. <span class="kilde-tag int">Int. konsensus 2023</span></p>
     <p class="fotnote">Litteratur: en randomisert studie (Weaver et al., NEJM 2002) fant færre kognitive senfølger etter HBO. Inklusjonskriterier for høy risiko der var blant annet bevissthetstap, COHb ≥25 %, alder ≥36 år og eksponering ≥24 timer. <span class="kilde-tag forslag">Forslag</span></p>
     <p><strong>Senfølger:</strong> nevropsykiatriske senfølger (parestesier, konsentrasjons- og hukommelsesvansker) hos 10–30 % av alvorlige tilfeller, særlig etter bevissthetstap. Ca. en tredjedel av disse er irreversible. Målt COHb korrelerer dårlig med senfølger. <span class="kilde-tag">EQS 26735</span> <span class="kilde-tag">Hdir 3.2.2</span></p>
+    <p class="int-avvik"><span class="kilde-tag int">Ulikt internasjonalt</span> Informer alle om forsinkede nevrologiske senfølger. <strong>Test kognisjonen 4–6 uker etter eksponering.</strong> Følg opp hjertet ved tegn på myokardskade. <span class="kilde-tag int">S2k CO 2021</span></p>
 
     <h3>Cyanid (HCN)</h3>
     <p>Hemmer energiomsetningen i mitokondriene og kan gi respirasjonsstans raskt. Ses ofte sammen med CO, særlig ved ulmebrann og brann i tekstiler og polyuretan. <span class="kilde-tag">EQS 26735</span> <span class="kilde-tag">Hdir 3.2.2</span></p>
     <p><strong>Klinikk:</strong> hodepine, kvalme, store pupiller, lufthunger, sløret bevissthet. Deretter arytmier, laktacidose og hypotensjon. Ved høye konsentrasjoner: kramper og bevisstløshet. Lyserød hud og liten forskjell mellom venøs og arteriell O<sub>2</sub>-metning. «Cherry lips». <span class="kilde-tag">Hdir 3.2.2</span> <span class="kilde-tag">EQS 26735</span></p>
     <div class="obs"><strong>Laktat &gt;10 mmol/L</strong> er sterkt mistenkelig på cyanidforgiftning, selv ved lett forhøyet COHb. Svært høy laktat i forhold til COHb: tenk cyanid. <span class="kilde-tag">EQS 26735</span> <span class="kilde-tag">Hdir 3.2.2</span></div>
+    <p class="int-avvik"><span class="kilde-tag int">Ulikt internasjonalt</span> <strong>Hydroksokobalamin straks ved laktat ≥8 mmol/L</strong> hos pasient eksponert for brannrøyk. Ikke vent på bekreftelse, men ikke gi antidoten ved normal laktat. <span class="kilde-tag int">Int. konsensus 2023</span> S2k: pH under 7,2 eller laktat over 10 mmol/L gjør cyanid svært sannsynlig. <span class="kilde-tag int">S2k CO 2021</span> Empirisk antidot ved sot, nedsatt bevissthet og hemodynamisk ustabilitet eller høy laktat. <span class="kilde-tag int">Eur. konsensus 2013</span> Natriumtiosulfat har usikker nytte. <span class="kilde-tag int">Int. konsensus 2023</span></p>
     <div class="tabell-wrap"><table>
       <thead><tr><th>Antidot</th><th>Dosering</th><th>Kilde</th></tr></thead>
       <tbody>
@@ -426,13 +439,14 @@
         <tr><td>Leie og ro</td><td>Hvile, ev. sedering. Halvsittende stilling.</td><td><span class="kilde-tag">EQS 28260</span></td></tr>
         <tr><td>Oksygen</td><td>5–10 L/min på maske ved betydelige plager, 1–4 L/min på nesekateter ved lette plager. Styr etter metning. Forsiktighet ved kols og CO<sub>2</sub>-retensjon.</td><td><span class="kilde-tag">EQS 28260</span></td></tr>
         <tr><td>Bronkodilatator</td><td>Salbutamol og ipratropium på forstøver, ev. teofyllin.</td><td><span class="kilde-tag">EQS 28260</span> <span class="kilde-tag">Hdir 3.2.3 [1C]</span></td></tr>
-        <tr><td>Steroider</td><td>Inhalasjonssteroider. Systemisk metylprednisolon 20–40 mg × 3 ved alvorlig skade eller påvirket pasient.</td><td><span class="kilde-tag">EQS 28260</span></td></tr>
-        <tr><td>Lungeødem</td><td>CPAP. Ved respiratorbehandling: lave tidalvolum (6–9 mL/kg i EQS). <strong>Ikke diuretika.</strong> Forsiktig væskebehandling.</td><td><span class="kilde-tag">EQS 28260</span></td></tr>
+        <tr><td>Steroider</td><td>Inhalasjonssteroider. Systemisk metylprednisolon 20–40 mg × 3 ved alvorlig skade eller påvirket pasient. <span class="int-avvik"><span class="kilde-tag int">Ulikt internasjonalt</span> Systemiske steroider frarådes ved inhalasjonsskade.</span></td><td><span class="kilde-tag">EQS 28260</span> <span class="kilde-tag int">Int. konsensus 2023</span></td></tr>
+        <tr><td>Nebulisert heparin og NAC</td><td><span class="int-avvik"><span class="kilde-tag int">Ulikt internasjonalt</span> Heparin 5000 IE på forstøver ved moderat og alvorlig skade (AIS 2–4). N-acetylcystein ved moderat skade. Ikke i EQS eller Hdir.</span></td><td><span class="kilde-tag int">Int. konsensus 2023</span></td></tr>
+        <tr><td>Lungeødem</td><td>CPAP. Ved respiratorbehandling: lave tidalvolum (6–9 mL/kg i EQS). <strong>Ikke diuretika.</strong> Forsiktig væskebehandling. <span class="int-avvik"><span class="kilde-tag int">Ulikt internasjonalt</span> Tidalvolum <strong>under 6 mL/kg ideell kroppsvekt</strong>, platåtrykk under 30 cmH<sub>2</sub>O. Tube med cuff ≥8,0 mm. Ved refraktær hypoksemi: bukleie, inhalert NO, nevromuskulær blokade, vurder vv-ECMO. HFOV frarådes.</span></td><td><span class="kilde-tag">EQS 28260</span> <span class="kilde-tag int">Int. konsensus 2023</span></td></tr>
         <tr><td>Sekret</td><td>Suging ved behov. Lungefysioterapi mot sekretstagnasjon og atelektaser, ev. acetylcystein.</td><td><span class="kilde-tag">EQS 28260</span></td></tr>
-        <tr><td>Antibiotika</td><td>Bare ved klinisk infeksjon.</td><td><span class="kilde-tag">EQS 28260</span></td></tr>
+        <tr><td>Antibiotika</td><td>Bare ved klinisk infeksjon. Profylaktiske antibiotika frarådes.</td><td><span class="kilde-tag">EQS 28260</span> <span class="kilde-tag int">Int. konsensus 2023</span></td></tr>
       </tbody>
     </table></div>
-    <p class="fotnote">Lungebeskyttende ventilasjon ved ARDS i dag er 4–8 mL/kg predikert kroppsvekt. Tallet 6–9 mL/kg i EQS bør oppdateres ved revisjon. <span class="kilde-tag forslag">Forslag</span></p>
+
   </section>
 
   <!-- ============ OBSERVASJON ============ -->
@@ -503,9 +517,11 @@
       <li>Diagnosen inhalasjonsskade stilles ut fra anamnese, kliniske funn og bronkoskopifunn. <span class="kilde-tag">EQS 28260</span></li>
       <li>Hos intubert pasient kan bronkoskopi også brukes til å fjerne sot, slimplugger og avstøtt slimhinne. <span class="kilde-tag forslag">Forslag</span></li>
     </ul>
+    <p class="int-avvik"><span class="kilde-tag int">Ulikt internasjonalt</span> Fiberbronkoskopi med <strong>AIS-gradering</strong> anbefales for diagnose og prognose. <strong>Terapeutisk lavage</strong> ved moderat og alvorlig skade, gjentatt lavage bare ved alvorlig skade. Tube ≥8,0 mm gjør bronkoskopi lettere. Graden styrer bruk av nebulisert heparin og NAC. <span class="kilde-tag int">Int. konsensus 2023</span></p>
+    
 
     <h3>Bronkoskopisk gradering (AIS)</h3>
-    <p class="fotnote">Abbreviated Injury Score etter Endorf og Gamelli (J Burn Care Res 2007). Brukes i brannskademiljøer. Ikke omtalt i EQS eller Hdir. <span class="kilde-tag forslag">Forslag</span></p>
+    <p class="fotnote">Abbreviated Injury Score etter Endorf og Gamelli (J Burn Care Res 2007). Anbefalt i internasjonal konsensus 2023. Ikke omtalt i EQS eller Hdir. <span class="kilde-tag int">Int. konsensus 2023</span></p>
     <div class="tabell-wrap"><table>
       <thead><tr><th>Grad</th><th>Funn</th></tr></thead>
       <tbody>
@@ -656,24 +672,30 @@
         <tr><td>EQS 28260: Inhalasjon av irriterende gasser. Lungemedisinsk avdeling, St. Olavs hospital</td><td>Rev. 1.0, gyldig fra 04.09.2014</td><td>Samme forfatter og godkjenner. <strong>Revisjonsfrist 23.03.2020 er passert.</strong></td></tr>
         <tr><td>Handlingskort bakvakt lungemedisin, St. Olavs hospital</td><td>2025</td><td>Intern</td></tr>
         <tr><td><a href="https://www.helsedirektoratet.no/retningslinjer/handtering-av-cbrne-hendelser-med-personskade" target="_blank" rel="noopener">Helsedirektoratet: Nasjonal faglig retningslinje for håndtering av CBRNE-hendelser med personskade (IS-2593)</a></td><td>April 2017, sist faglig oppdatert 24.04.2017</td><td>Gjeldende versjon per desember 2026. Redaktør Erik Rasmus Nakstad (CBRNE-senteret, OUS).</td></tr>
+        <tr><td><a href="https://doi.org/10.1186/s13054-023-04718-w" target="_blank" rel="noopener">An international RAND/UCLA expert panel to determine the optimal diagnosis and management of burn inhalation injury</a>. Crit Care 2023 (PMID 38012797)</td><td>2023</td><td>Internasjonal ekspertkonsensus (15 eksperter, RAND/UCLA). Ikke en retningslinje, men den nyeste samlede anbefalingen. Merket <span class="kilde-tag int">Int. konsensus 2023</span></td></tr>
+        <tr><td><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8607608" target="_blank" rel="noopener">S2k-Leitlinie: Diagnostik und Therapie der Kohlenmonoxidvergiftung</a>. Jüttner B et al. GMS Ger Med Sci 2021;19:Doc13</td><td>2021</td><td>Tysk nasjonal retningslinje. Merket <span class="kilde-tag int">S2k CO 2021</span></td></tr>
+        <tr><td><a href="https://pubmed.ncbi.nlm.nih.gov/22828651/" target="_blank" rel="noopener">Cyanide poisoning by fire smoke inhalation: a European expert consensus</a>. Anseeuw K et al. Eur J Emerg Med 2013</td><td>2013</td><td>Europeisk konsensus. Merket <span class="kilde-tag int">Eur. konsensus 2013</span></td></tr>
         <tr><td><a href="https://metodebok.no/bok/cbrne/cbrne-medisin-(hdir)" target="_blank" rel="noopener">Metodebok: CBRNE-medisin (Hdir)</a></td><td>Kapitlene «Diagnostisering og håndtering» v1.1 (08.12.2023), «Akuttbehandling, innleggelse, transport» v1.2, «Oversikt kjemiske stoffer» v1.4 og «Oversikt B-agens» v1.3 (alle 12.12.2023)</td><td>Ordrett sammenlignet med Hdir-PDF-en: teksten er identisk med Hdir 2017. Bare formatering og lenker er endret. Ingen faglige avvik.</td></tr>
       </tbody>
     </table></div>
 
     <h3>Avvik og forslag til revisjon av EQS</h3>
     <div class="tabell-wrap"><table>
-      <thead><tr><th>Tema</th><th>EQS</th><th>Hdir 2017 eller litteratur</th><th>Forslag</th></tr></thead>
+      <thead><tr><th>Tema</th><th>EQS</th><th>Hdir 2017 eller litteratur</th><th>Internasjonalt</th><th>Forslag</th></tr></thead>
       <tbody>
-        <tr><td><strong>Cyanokit-dose</strong></td><td>«5 mg i.v.» (26735)</td><td>5 g i.v., kan gjentas. Barn 70 mg/kg</td><td><strong>Rett til 5 g snarest</strong></td></tr>
-        <tr><td>Alternativ cyanidantidot</td><td>Ikke nevnt</td><td>Natriumtiosulfat 12 g i.v.</td><td>Ta inn</td></tr>
-        <tr><td>Trykkammer</td><td>Haukeland (Håkonsvern), Ullevål (FFI Kjeller). COHb-grenser 12 % (gravid) og 25 %</td><td>OUS, Haukeland, UNN. «Vurder» [1D]. Kontakt CBRNE-senteret</td><td>Oppdater sentre og kontaktvei</td></tr>
-        <tr><td>Steroider</td><td>Prednisolon 60 mg eller metylprednisolon 40 mg × 3 (26735), 20–40 mg × 3 (28260)</td><td>«Enkelte ganger ved alvorlige symptomer» [1C]</td><td>Samordne dosene i de to dokumentene</td></tr>
-        <tr><td>Tidalvolum ved lungeødem</td><td>6–9 mL/kg</td><td>Ikke omtalt. Dagens standard ved ARDS er 4–8 mL/kg PBW</td><td>Oppdater</td></tr>
-        <tr><td>Observasjonstid</td><td>Faste tider: noen timer, 6–12 t, 12 t, 24 t</td><td>Ingen faste tider. Symptomer kun fra øvre luftveier kan ofte observeres hjemme</td><td>Behold EQS-tidene. De er strengere og tydelige</td></tr>
-        <tr><td>Bronkoskopi</td><td>Første døgn ved alvorlig påvirkning</td><td>Ikke omtalt</td><td>Vurder AIS-gradering og bronkoskopisk toalett hos intuberte</td></tr>
-        <tr><td>Dekontaminering</td><td>«Ta av eksponerte klær»</td><td>Minimums- og standarddekontaminering, sone utenfor akuttmottak</td><td>Henvis til sykehusets CBRNE-delplan</td></tr>
-        <tr><td>Oppfølging</td><td>RADS, poliklinisk oppfølging</td><td>Ikke omtalt</td><td>Konkretiser tidspunkt og undersøkelser (spirometri, DLCO)</td></tr>
-        <tr><td>Kilder</td><td>Håndbok i NBC-medisin, UpToDate, BMJ Best Practice, Giftinformasjonen</td><td>Hdir IS-2593 (2017) er nyere og normativt bindende</td><td>Henvis til Hdir-retningslinjen</td></tr>
+        <tr><td><strong>Cyanokit-dose</strong></td><td>«5 mg i.v.» (26735)</td><td>5 g i.v., kan gjentas. Barn 70 mg/kg</td><td>5 g</td><td><strong>Rett til 5 g snarest</strong></td></tr>
+        <tr><td>Alternativ cyanidantidot</td><td>Ikke nevnt</td><td>Natriumtiosulfat 12 g i.v.</td><td>Usikker nytte (Int. 2023)</td><td>Ta inn</td></tr>
+        <tr><td>Trykkammer</td><td>Haukeland (Håkonsvern), Ullevål (FFI Kjeller). COHb-grenser 12 % (gravid) og 25 %</td><td>OUS, Haukeland, UNN. «Vurder» [1D]. Kontakt CBRNE-senteret</td><td>Klinikk, ikke COHb. Start innen 6 t, ikke etter 24 t (S2k)</td><td>Oppdater sentre og kontaktvei</td></tr>
+        <tr><td>Steroider</td><td>Prednisolon 60 mg eller metylprednisolon 40 mg × 3 (26735), 20–40 mg × 3 (28260)</td><td>«Enkelte ganger ved alvorlige symptomer» [1C]</td><td><strong>Frarådes</strong> (Int. 2023)</td><td>Samordne dosene i de to dokumentene</td></tr>
+        <tr><td>Tidalvolum ved lungeødem</td><td>6–9 mL/kg</td><td>Ikke omtalt. Dagens standard ved ARDS er 4–8 mL/kg PBW</td><td>Under 6 mL/kg IBW, platå &lt;30 (Int. 2023)</td><td>Oppdater</td></tr>
+        <tr><td>Observasjonstid</td><td>Faste tider: noen timer, 6–12 t, 12 t, 24 t</td><td>Ingen faste tider. Symptomer kun fra øvre luftveier kan ofte observeres hjemme</td><td>Symptomer: alltid innleggelse. Uten symptomer og COHb &lt;5 %: vanligvis hjem (S2k)</td><td>Behold EQS-tidene. De er strengere og tydelige</td></tr>
+        <tr><td>Bronkoskopi</td><td>Første døgn ved alvorlig påvirkning</td><td>Ikke omtalt</td><td>AIS-gradering, lavage ved moderat og alvorlig skade (Int. 2023)</td><td>Vurder AIS-gradering og bronkoskopisk toalett hos intuberte</td></tr>
+        <tr><td>Dekontaminering</td><td>«Ta av eksponerte klær»</td><td>Minimums- og standarddekontaminering, sone utenfor akuttmottak</td><td>–</td><td>Henvis til sykehusets CBRNE-delplan</td></tr>
+        <tr><td>Oppfølging</td><td>RADS, poliklinisk oppfølging</td><td>Ikke omtalt</td><td>Kognitiv test etter 4–6 uker ved CO (S2k)</td><td>Konkretiser tidspunkt og undersøkelser (spirometri, DLCO)</td></tr>
+        <tr><td>Cyanid, laktatgrense</td><td>&gt;10 mmol/L</td><td>«Svært høy laktat i forhold til COHb»</td><td><strong>≥8 mmol/L</strong> (Int. 2023)</td><td>Vurder 8 mmol/L</td></tr>
+        <tr><td>Nebulisert heparin, NAC</td><td>Ikke nevnt (NAC mot sekret)</td><td>Ikke nevnt</td><td>Heparin 5000 IE ved moderat og alvorlig skade (Int. 2023)</td><td>Vurder</td></tr>
+        <tr><td>EKG og troponin ved CO</td><td>Ikke nevnt</td><td>Ikke nevnt</td><td>Hos alle (S2k)</td><td>Ta inn</td></tr>
+        <tr><td>Kilder</td><td>Håndbok i NBC-medisin, UpToDate, BMJ Best Practice, Giftinformasjonen</td><td>Hdir IS-2593 (2017) er nyere og normativt bindende</td><td>Int. konsensus 2023, S2k 2021</td><td>Henvis til Hdir-retningslinjen</td></tr>
       </tbody>
     </table></div>
   </section>
@@ -730,14 +752,15 @@
     }
     if(lob && e !== 'co' && !/24/.test(tid)){ tid = 'Innlegg 24 timer'; grunn.push('bevissthetstap'); }
     const varsler = [];
-    if(la !== null && la > 10) varsler.push('<strong>Laktat ' + String(la).replace('.',',') + ':</strong> sterk mistanke om cyanid. Gi hydroksokobalamin (Cyanokit) 5 g i.v. nå.');
+    if(la !== null && la > 10) varsler.push('<strong>Laktat ' + String(la).replace('.',',') + ':</strong> sterk mistanke om cyanid. Gi hydroksokobalamin (Cyanokit) 5 g i.v. nå (EQS og internasjonalt).');
+    else if(la !== null && la >= 8 && e !== 'hoy' && e !== 'lav') varsler.push('<strong>Laktat ' + String(la).replace('.',',') + ':</strong> over den internasjonale grensen (≥8 mmol/L) for hydroksokobalamin 5 g i.v. ved brannrøyk. EQS-grensen er 10.');
     else if(la !== null && la > 4 && (co === null || co < 15)) varsler.push('Laktat høy i forhold til COHb: tenk cyanid.');
     const hbo = [];
     if(co !== null && co > 25) hbo.push('COHb over 25 %');
     if(gr && co !== null && co > 12) hbo.push('gravid med COHb over 12 %');
     if(lob && co !== null && co > 10) hbo.push('bevissthetstap med forhøyet COHb');
     if(hbo.length) varsler.push('<strong>Vurder trykkammer (HBO):</strong> ' + hbo.join(', ') + '. Kontakt bakvakt lunge og hyperbarvakt.');
-    if(co !== null && co > 3) tiltak.unshift('100 % oksygen på maske med reservoar til COHb er normalisert');
+    if(co !== null && co > 3) tiltak.unshift('100 % oksygen på maske med reservoar til COHb er under 3 % og pasienten er symptomfri. EKG og troponin (S2k)');
     if(ob) tiltak.unshift('Bronkodilatator på forstøver, vurder inhalasjonssteroid');
     r.innerHTML = '<strong>' + tid + '</strong><br><span class="fotnote">Grunnlag: ' + grunn.join(', ') + '. ' + (e==='co'||e==='ukjent' ? 'EQS 26735' : 'EQS 28260') + '.</span>' +
       (varsler.length ? '<div class="obs" style="margin:.5rem 0">' + varsler.join('<br>') + '</div>' : '') +
