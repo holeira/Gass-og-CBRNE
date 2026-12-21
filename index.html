@@ -1,0 +1,714 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow">
+<title>Røykskader, gass og CBRNE — Lungemedisinsk avdeling, St. Olavs hospital</title>
+<meta name="claude:search" content="Klinisk oppslagsside for leger om inhalasjonsskader etter brannrøyk, CO, cyanid og irriterende gasser, og om CBRNE-beredskap. Faner med flytskjema, observasjonsvelger, bronkoskopi og antidoter. Kildemerket mot St. Olavs EQS og Helsedirektoratets CBRNE-retningslinje.">
+<style>
+  :root { --blå:#1a3a5c; --mellomblå:#2563a8; --lyseblå:#dbeafe; --grønn:#166534; --lysgrønn:#dcfce7; --grønnbg:#dcfce7;
+    --rød:#991b1b; --lysrød:#fee2e2; --gul:#92400e; --lysgul:#fef3c7; --grå:#374151; --kant:#e5e7eb;
+    --ka:#e8f08a; --kb:#f8d34f; --kc:#f6a35b; --kd:#ef6f5e; --ke:#e2416f; }
+  * { box-sizing:border-box; margin:0; padding:0; }
+  body { font-family:'Segoe UI',system-ui,sans-serif; color:var(--grå); background:#f8fafc; line-height:1.6; }
+  header { background:var(--blå); color:#fff; padding:2.2rem 1.5rem 1.8rem; text-align:center; }
+  header h1 { font-size:2rem; font-weight:700; margin-bottom:.4rem; }
+  header .sub { font-size:1rem; opacity:.88; max-width:680px; margin:0 auto; }
+  .badges { margin-top:1rem; display:flex; flex-wrap:wrap; gap:.5rem; justify-content:center; }
+  .badge { background:rgba(255,255,255,.18); border:1px solid rgba(255,255,255,.3); border-radius:999px; font-size:.78rem; padding:.2rem .75rem; }
+  .ki-varsel { color:#b42318; background:#fef3f2; border-left:4px solid #d92d20; border-radius:4px; padding:6px 10px; margin:6px auto 10px; font-size:14px; font-weight:600; max-width:680px; text-align:left; }
+  .container { max-width:980px; margin:0 auto; padding:1.5rem 1rem 4rem; }
+  h2.seksjonstit { font-size:1.25rem; color:var(--blå); font-weight:700; border-bottom:2px solid var(--mellomblå); padding-bottom:.4rem; margin:1rem 0 1rem; }
+  h3 { color:var(--blå); font-size:1.02rem; margin:1.3rem 0 .5rem; }
+  p, li { font-size:.93rem; }
+  ul, ol { padding-left:1.3rem; margin:.4rem 0 .8rem; }
+  li { margin:.3rem 0; }
+  a { color:var(--mellomblå); }
+  .info { background:var(--lyseblå); border-left:4px solid var(--mellomblå); border-radius:6px; padding:.85rem 1rem; margin:.75rem 0; font-size:.91rem; }
+  .obs { background:var(--lysgul); border-left:4px solid #d97706; border-radius:6px; padding:.85rem 1rem; margin:.75rem 0; font-size:.91rem; }
+  .fotnote { font-size:.8rem; color:#64748b; margin:.3rem 0 .8rem; }
+  .kilde-tag { display:inline-block; background:#eef2f7; color:#475569; border-radius:4px; font-size:.7rem; font-weight:600; padding:0 .4rem; margin-left:.15rem; white-space:nowrap; vertical-align:1px; }
+  .kilde-tag.mb { background:#ccfbf1; color:#0f766e; }
+  .mb-avvik { display:block; margin-top:.3rem; padding:.25rem .5rem; border-left:3px solid #14b8a6; background:#f0fdfa; font-size:.84rem; border-radius:3px; }
+  .kilde-tag.forslag { background:#ede9fe; color:#5b21b6; }
+  /* faner */
+  .faner { display:flex; flex-wrap:wrap; gap:.35rem; margin:1.2rem 0 .5rem; position:sticky; top:0; background:#f8fafc; padding:.5rem 0; z-index:5; border-bottom:1px solid var(--kant); }
+  .faner button { font:inherit; font-size:.85rem; border:1px solid var(--kant); background:#fff; color:var(--blå); border-radius:999px; padding:.35rem .85rem; cursor:pointer; }
+  .faner a.fanelenke { font-size:.85rem; border:1px solid #f9a8d4; background:#fdf2f8; color:#9d174d; border-radius:999px; padding:.35rem .85rem; text-decoration:none; }
+  .faner a.fanelenke[href^="kreft"] { border-color:#cbd5e1; background:#f1f5f9; color:var(--blå); }
+  .fs-kalk { max-width:820px; margin:.4rem auto .6rem; }
+  .faner button[aria-selected="true"] { background:var(--mellomblå); border-color:var(--mellomblå); color:#fff; font-weight:600; }
+  /* tabeller */
+  .tabell-wrap { overflow-x:auto; margin:.5rem 0; }
+  table { border-collapse:collapse; width:100%; background:#fff; font-size:.86rem; }
+  th, td { border:1px solid var(--kant); padding:.45rem .6rem; text-align:left; vertical-align:top; }
+  th { background:var(--blå); color:#fff; font-weight:600; }
+  table.liten { font-size:.84rem; }
+  table.liten td:last-child { text-align:right; width:3rem; }
+  .kat-tabell tr.k-a td:first-child { border-left:6px solid var(--ka); }
+  .kat-tabell tr.k-b td:first-child { border-left:6px solid var(--kb); }
+  .kat-tabell tr.k-c td:first-child { border-left:6px solid var(--kc); }
+  .kat-tabell tr.k-d td:first-child { border-left:6px solid var(--kd); }
+  .kat-tabell tr.k-e td:first-child { border-left:6px solid var(--ke); }
+  .matrise td { text-align:center; font-size:.8rem; }
+  .matrise td:first-child { text-align:left; font-weight:600; }
+  .m-2a { background:#fde68a; } .m-2b { background:#fed7aa; } .m-ingen { background:#fecdd3; } .m-skade { background:#b91c1c; color:#fff; }
+  /* flyt */
+  ol.flyt { list-style:none; padding:0; counter-reset:f; }
+  ol.flyt li { counter-increment:f; background:#fff; border:1px solid var(--kant); border-radius:8px; padding:.65rem .9rem .65rem 2.8rem; position:relative; margin:.45rem 0; }
+  ol.flyt li::before { content:counter(f); position:absolute; left:.8rem; top:.6rem; background:var(--mellomblå); color:#fff; width:1.5rem; height:1.5rem; border-radius:50%; text-align:center; font-weight:700; font-size:.85rem; line-height:1.5rem; }
+  ol.flyt li:first-child::before { background:#b91c1c; }
+  /* kort */
+  .to-kol { display:grid; grid-template-columns:repeat(auto-fit,minmax(280px,1fr)); gap:1rem; }
+  .kort { background:#fff; border:1px solid var(--kant); border-radius:8px; padding:.8rem 1rem; }
+  .kort h3 { margin-top:0; }
+  ul.tett li { margin:.1rem 0; font-size:.86rem; }
+  .kat-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(170px,1fr)); gap:.6rem; margin:.8rem 0; }
+  .kat { border-radius:8px; padding:.7rem .8rem; color:#1f2937; }
+  .kat h3 { margin:0 0 .3rem; font-size:.92rem; color:#111827; }
+  .kat p { font-size:.82rem; }
+  .k-a.kat { background:var(--ka); } .k-b.kat { background:var(--kb); } .k-c.kat { background:var(--kc); } .k-d.kat { background:var(--kd); color:#fff; } .k-e.kat { background:var(--ke); color:#fff; }
+  .k-d.kat h3, .k-e.kat h3 { color:#fff; }
+  /* kalkulator */
+  .kalk { background:#fff; border:2px solid var(--mellomblå); border-radius:10px; padding:1rem 1.1rem; margin:1rem 0; }
+  .kalk h3 { margin-top:0; }
+  .kalk fieldset { border:1px solid var(--kant); border-radius:6px; padding:.5rem .8rem .6rem; margin:.6rem 0; }
+  .kalk legend { font-weight:700; color:var(--blå); font-size:.88rem; padding:0 .3rem; }
+  .kalk label { display:block; font-size:.88rem; margin:.25rem 0; cursor:pointer; }
+  .kalk input[type=number] { font:inherit; width:7rem; padding:.25rem .4rem; border:1px solid #cbd5e1; border-radius:4px; margin-left:.3rem; }
+  .kalk-rad { display:flex; flex-wrap:wrap; gap:1rem; }
+  .kalk-rad label { display:inline-block; }
+  .resultat { background:var(--lyseblå); border-radius:6px; padding:.7rem .9rem; margin-top:.6rem; font-size:.92rem; }
+  .resultat.stor { font-size:.95rem; }
+  .resultat .katnavn { font-size:1.3rem; font-weight:800; display:inline-block; padding:.05rem .6rem; border-radius:6px; margin-right:.4rem; }
+  .resultat ul { margin:.4rem 0 0; }
+  /* tidslinje */
+  .tidslinje { border-left:3px solid var(--mellomblå); margin:.6rem 0 1rem .4rem; padding-left:1rem; }
+  .tl { position:relative; margin:.6rem 0; font-size:.9rem; display:flex; gap:.8rem; flex-wrap:wrap; }
+  .tl::before { content:""; position:absolute; left:-1.45rem; top:.4rem; width:.75rem; height:.75rem; border-radius:50%; background:var(--mellomblå); }
+  .tl-tid { font-weight:700; color:var(--blå); min-width:6.5rem; }
+  .tl span:last-child { flex:1; min-width:220px; }
+  .ressurs-grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(260px,1fr)); gap:.7rem; }
+  .ressurs { background:#fff; border:1px solid var(--kant); border-radius:7px; padding:.7rem .9rem; font-size:.86rem; }
+  .ressurs a { font-weight:600; text-decoration:none; }
+  .ressurs .kilde { display:block; font-size:.78rem; color:#64748b; margin-top:.2rem; }
+  footer { background:var(--blå); color:rgba(255,255,255,.78); text-align:center; padding:1.4rem; font-size:.82rem; }
+  footer a { color:#fff; }
+  .kildebar { display:flex; flex-wrap:wrap; gap:.4rem; align-items:center; background:#fff; border:1px solid var(--kant); border-radius:8px; padding:.55rem .75rem; margin:.8rem 0 1rem; font-size:.84rem; }
+  .kb-tit { font-weight:700; color:var(--blå); }
+  .kb { background:#eef2f7; border-radius:999px; padding:.15rem .65rem; color:#334155; text-decoration:none; }
+  a.kb { background:var(--lyseblå); color:var(--mellomblå); font-weight:600; }
+  a.kb:hover { text-decoration:underline; }
+  a.kb-intern { background:var(--mellomblå); color:#fff; }
+  .kb-sep { flex-basis:0; width:1px; height:1.2rem; background:var(--kant); margin:0 .2rem; }
+  .fs-skjema { margin-top:.4rem; }
+  .fs-skjema label { display:flex; gap:.35rem; align-items:flex-start; font-size:.8rem; margin:.15rem 0; cursor:pointer; }
+  .fs-skjema label i { margin-left:auto; font-style:normal; color:#64748b; padding-left:.3rem; }
+  .fs-skjema input[type=checkbox] { margin-top:.15rem; }
+  .fs-inp { justify-content:space-between; align-items:center !important; }
+  .fs-inp input { font:inherit; font-size:16px; width:5.5rem; padding:.15rem .3rem; border:1px solid #cbd5e1; border-radius:4px; }
+  .fs-res { margin-top:.35rem; background:var(--lyseblå); border-radius:5px; padding:.3rem .45rem; font-size:.8rem; font-weight:600; color:var(--blå); }
+  .fs-res.neg { background:#dcfce7; color:var(--grønn); } .fs-res.pos { background:#fee2e2; color:#991b1b; }
+  /* flytskjema */
+  .prikk { display:inline-block; width:.6rem; height:.6rem; border-radius:50%; background:#7c3aed; vertical-align:middle; margin-left:.15rem; }
+  .fs-start { background:var(--blå); color:#fff; text-align:center; border-radius:10px; padding:.7rem 1rem; font-weight:700; font-size:1.05rem; max-width:520px; margin:0 auto; }
+  .fs-start span { display:block; font-weight:400; font-size:.82rem; opacity:.85; }
+  .fs-pil { text-align:center; color:#94a3b8; font-size:1.3rem; line-height:1.4; }
+  .fs-spor { display:grid; grid-template-columns:1fr 1.5fr 1fr; gap:.8rem; align-items:start; }
+  .fs-kol { border-radius:10px; padding:.6rem; }
+  .fs-rod { background:#fef2f2; border:2px solid #dc2626; }
+  .fs-bla { background:#eff6ff; border:2px solid var(--mellomblå); }
+  .fs-rosa { background:#fdf2f8; border:2px solid #db2777; }
+  .fs-hode { font-weight:800; text-align:center; margin-bottom:.4rem; font-size:.95rem; }
+  .fs-rod .fs-hode { color:#b91c1c; } .fs-bla .fs-hode { color:var(--blå); } .fs-rosa .fs-hode { color:#be185d; }
+  a.fs-boks { display:block; background:#fff; border:1px solid var(--kant); border-radius:8px; padding:.5rem .65rem; text-decoration:none; color:var(--grå); font-size:.84rem; line-height:1.35; box-shadow:0 1px 2px rgba(0,0,0,.05); }
+  a.fs-boks:hover, a.fs-k:hover, a.fs-slutt:hover { box-shadow:0 3px 10px rgba(0,0,0,.15); }
+  a.fs-boks strong { display:block; color:#111827; font-size:.88rem; }
+  a.fs-boks span { display:block; margin-top:.1rem; }
+  a.fs-boks span.prikk, a.fs-boks strong span.prikk { display:inline-block; margin-top:0; }
+  .nyaha { display:inline-block; background:#7c3aed; color:#fff !important; font-size:.62rem; font-weight:700; line-height:1.2; padding:.05rem .35rem; border-radius:.6rem; vertical-align:middle; margin:0 .1rem; white-space:nowrap; }
+  a.fs-boks span.nyaha, a.fs-boks strong span.nyaha { display:inline-block; margin-top:0; }
+  .fs-k.k-d .nyaha, .fs-k.k-e .nyaha { background:#fff; color:#7c3aed !important; }
+  .fs-wbox { border-radius:.6rem; padding:.2rem .45rem .5rem; }
+  .fs-wl { background:#ecfdf5; border:2px solid #10b981; }
+  .fs-wh { background:#fff7ed; border:2px solid #f97316; align-self:start; }
+  .fs-wl > a.fs-boks:first-child { border-left:4px solid #10b981; }
+  .fs-wh > a.fs-boks:first-child { border-left:4px solid #f97316; }
+  .fs-stans { margin-top:.6rem; border:2px dashed #dc2626 !important; }
+  .fs-gronn { background:#dcfce7 !important; }
+  .fs-svak { border-style:dashed !important; opacity:.9; }
+  .fs-stiplet { font-size:1.1rem; }
+  .fs-gren, .fs-to { display:grid; grid-template-columns:1fr 1fr; gap:.4rem; }
+  .fs-kat { display:grid; grid-template-columns:repeat(6,minmax(0,1fr)); gap:.45rem; }
+  a.fs-k { display:flex; flex-direction:column; gap:.15rem; border-radius:8px; padding:.55rem .55rem .5rem; text-decoration:none; color:#111827; font-size:.8rem; line-height:1.3; }
+  a.fs-k b { font-size:1.25rem; }
+  a.fs-k em { font-style:normal; font-weight:600; font-size:.78rem; margin-bottom:.2rem; }
+  a.fs-k small { margin-top:auto; padding-top:.3rem; opacity:.8; font-size:.72rem; }
+  .fs-k.k-a { background:var(--ka); } .fs-k.k-b { background:var(--kb); } .fs-k.k-c { background:var(--kc); } .fs-k.k-c3 { background:#f28a4a; }
+  .fs-k.k-d { background:var(--kd); color:#fff; } .fs-k.k-e { background:var(--ke); color:#fff; }
+  .fs-k.k-d .prikk, .fs-k.k-e .prikk { background:#fff; }
+  a.fs-slutt { display:block; background:#fff; border:2px solid var(--grønn); border-radius:10px; padding:.6rem .9rem; text-decoration:none; color:var(--grå); text-align:center; font-size:.86rem; max-width:720px; margin:0 auto 1.5rem; }
+  a.fs-slutt strong { display:block; color:var(--grønn); font-size:.95rem; }
+  @media (max-width:820px) { .fs-spor { grid-template-columns:1fr; } .fs-kat { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+  @media (max-width:600px) { header h1 { font-size:1.45rem; } .faner button { font-size:.78rem; padding:.3rem .6rem; } }
+  @media print { .faner { display:none; } .fane[hidden] { display:block !important; } }
+  /* Gass og CBRNE */
+  @media (min-width:821px) { .fs-spor { grid-template-columns:repeat(3,1fr); } }
+  a.fs-boks span.kilde-tag, a.fs-boks span span.kilde-tag { display:inline-block; margin-top:.15rem; }
+  a.fs-slutt strong { display:block; margin-bottom:.2rem; }
+</style>
+</head>
+<body>
+<nav class="gn" aria-label="Fagressurser"><style>
+.gn{background:#0f2535;font-family:"IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-size:14px;line-height:1}
+.gn ul{list-style:none;margin:0 auto;padding:0 12px;max-width:1180px;display:flex;flex-wrap:wrap;align-items:stretch;gap:0}
+.gn li{margin:0;display:flex;align-items:stretch}
+.gn a{display:flex;align-items:center;padding:9px 13px;color:#9bb8cc;text-decoration:none;border-bottom:3px solid transparent;white-space:nowrap}
+.gn a:hover{color:#fff;background:rgba(255,255,255,.07)}
+.gn a[aria-current="page"]{color:#fff;font-weight:700;border-bottom-color:#7fb6dd;background:rgba(255,255,255,.04)}
+.gn a[aria-current="section"]{color:#dce9f2;font-weight:600;border-bottom-color:#4a90c4}
+.gn .sep{display:flex;align-items:center;padding:0 2px;color:#2a4a60;font-size:18px;user-select:none}
+.gn .sub{font-size:13px;padding:9px 11px}
+.gn a[aria-current="page"].sub{color:#fff;background:#1a3a5c;border-bottom-color:#7fb6dd;border-radius:4px 4px 0 0}
+@media print{.gn{display:none}}
+</style><ul><li><a href="https://holeira.github.io/Fagressurser/">Fagressurser</a></li><li><a href="https://holeira.github.io/Lungekreft/">Lungekreft</a></li><li><a href="https://holeira.github.io/Lungeinfeksjoner/">Lungeinfeksjoner</a></li><li><a href="https://holeira.github.io/ILD/">ILD</a></li><li><a href="https://holeira.github.io/Lungeemboli/">Lungeemboli</a></li><li><a href="https://holeira.github.io/Gass-og-CBRNE/" aria-current="page">Gass og CBRNE</a></li></ul></nav>
+<header>
+  <h1>Røykskader, gass og CBRNE</h1>
+  <p class="ki-varsel" role="note">⚠ Laget med hjelp av KI. Vurder kvaliteten og påliteligheten til innholdet før du bruker det. Kontroller ved å sjekke kildene.</p>
+  <p class="sub">Inhalasjonsskader etter brannrøyk, CO, cyanid og irriterende gasser, og lungelegens rolle ved kjemiske hendelser og CBRNE-beredskap.</p>
+  <div class="badges">
+    <span class="badge">Lungemedisinsk avdeling, St. Olavs hospital</span>
+    <span class="badge">EQS 26735 · 28260</span>
+    <span class="badge">Hdir IS-2593 (2017)</span><span class="badge">Oppdatert des 2026</span>
+  </div>
+</header>
+
+<div class="container">
+
+  <div class="obs"><strong>Slik leser du siden.</strong> Teksten bygger på St. Olavs EQS-prosedyrer for inhalasjonsskader (ID 26735, CO og cyanid) og inhalasjon av irriterende gasser (ID 28260), og på Helsedirektoratets nasjonale faglige retningslinje for CBRNE-hendelser med personskade (IS-2593). Hver påstand er merket med kilde. Der den nasjonale retningslinjen avviker fra EQS, står det i en grønn boks merket <span class="kilde-tag mb">Ulikt i Hdir</span>. Punkter merket <span class="kilde-tag forslag">Forslag</span> er sammenstillinger eller litteratur som ikke står i EQS eller Hdir. <strong>Begge EQS-dokumentene har revisjonsfrist 23.03.2020 og er ikke revidert.</strong> Siden er et oppslagsverk og erstatter ikke EQS.</div>
+
+  <div class="kildebar">
+    <span class="kb-tit">Kilder:</span>
+    <span class="kb">EQS 26735 · 28260 (St. Olav, intern)</span>
+    <span class="kb">Handlingskort bakvakt lunge 2025 (intern)</span>
+    <a class="kb" href="https://www.helsedirektoratet.no/retningslinjer/handtering-av-cbrne-hendelser-med-personskade" target="_blank" rel="noopener">Hdir CBRNE-retningslinje</a>
+    <a class="kb" href="https://metodebok.no/bok/cbrne/cbrne-medisin-(hdir)" target="_blank" rel="noopener">Metodebok: CBRNE-medisin</a>
+    <a class="kb" href="https://www.helsebiblioteket.no/innhold/nasjonal-faglig-retningslinje/cbrne-hendelser-med-personskade" target="_blank" rel="noopener">Helsebiblioteket</a>
+  </div>
+
+  <nav class="faner" role="tablist" aria-label="Kapitler">
+    <button role="tab" data-fane="flytskjema" aria-selected="true">Flytskjema</button>
+    <button role="tab" data-fane="brannroyk">Brannrøyk, CO og cyanid</button>
+    <button role="tab" data-fane="irriterende">Irriterende gasser</button>
+    <button role="tab" data-fane="observasjon">Observasjonstid</button>
+    <button role="tab" data-fane="bronkoskopi">Bronkoskopi og senfølger</button>
+    <button role="tab" data-fane="kjemikalier">Andre kjemikalier og antidoter</button>
+    <button role="tab" data-fane="cbrne">CBRNE-beredskap</button>
+    <button role="tab" data-fane="kilder">Kilder og avvik</button>
+  </nav>
+
+  <!-- ============ FLYTSKJEMA ============ -->
+  <section class="fane" id="flytskjema" aria-label="Flytskjema">
+    <h2 class="seksjonstit">Flytskjema: pasient eksponert for røyk eller gass</h2>
+    <p class="fotnote" style="margin-top:-.5rem">Sammenstilt fra EQS 26735, EQS 28260 og Hdir kap. 2.10, 3.1 og 3.2.10. Klikk på en boks for detaljer.</p>
+
+    <div class="fs-start">Eksponert for brannrøyk, gass eller damp <span>brann, industri, gjødselkjeller, laboratorium, ukjent kilde</span></div>
+    <div class="fs-pil">↓</div>
+    <a class="fs-slutt" href="#cbrne" data-gaa="cbrne" style="border-color:#dc2626">
+      <strong>1. Egen sikkerhet og dekontaminering</strong><br>
+      Mulig ytre forurensning? Bruk beskyttelsesutstyr. Klær av (klipp, ikke dra over hodet), skyll hud og øyne. Sterk gasslukt, også brannrøyk: kle alltid av pasienten før innleggelse. <span class="kilde-tag">Hdir 2.11</span>
+    </a>
+    <div class="fs-pil">↓</div>
+    <a class="fs-slutt" href="#brannroyk" data-gaa="brannroyk">
+      <strong>2. ABC, GCS og 100 % oksygen</strong><br>
+      Sot i ansikt, munn eller svelg, svidde nesehår, heshet eller stridor: tilkall anestesi tidlig for vurdering av intubasjon. Oksygen 15 L/min på maske med reservoar ved mistanke om CO eller cyanid. <span class="kilde-tag">EQS 26735</span> <span class="kilde-tag">Hdir 3.2.10, 7.1</span>
+    </a>
+    <div class="fs-pil">↓</div>
+    <a class="fs-slutt" href="#brannroyk" data-gaa="brannroyk">
+      <strong>3. Arteriell blodgass er obligat</strong><br>
+      COHb, laktat, pO<sub>2</sub>, pCO<sub>2</sub>, syre–base. Røntgen thorax. Anamnese: hva brant, lukket rom, varighet, bevissthetstap, hvilken gass. <span class="kilde-tag">EQS 26735</span>
+    </a>
+    <div class="fs-pil">↓</div>
+
+    <div class="fs-spor">
+      <div class="fs-kol fs-rod">
+        <div class="fs-hode">CO</div>
+        <a class="fs-boks" href="#brannroyk" data-gaa="brannroyk">
+          <strong>Forhøyet COHb</strong>
+          <span>Røykere kan ha opptil ca. 10 %. Høyere er svært uvanlig. <span class="kilde-tag">EQS 26735</span></span>
+        </a>
+        <div class="fs-pil">↓</div>
+        <a class="fs-boks" href="#brannroyk" data-gaa="brannroyk">
+          <strong>100 % O<sub>2</sub> på tett maske</strong>
+          <span>Kols med CO<sub>2</sub>-retensjon: kort tid med høy flow for å lufte ut CO, så kontinuerlig overvåkning. <span class="kilde-tag">EQS 26735</span> <span class="kilde-tag">Hdir 3.2.10</span></span>
+        </a>
+        <div class="fs-pil">↓</div>
+        <a class="fs-boks" href="#brannroyk" data-gaa="brannroyk">
+          <strong>Vurder trykkammer (HBO)</strong>
+          <span>Bevisstløshet, COHb &gt;25 %, gravid med COHb &gt;12 %. Diskuter med hyperbarvakt. <span class="kilde-tag">EQS 26735</span></span>
+        </a>
+      </div>
+
+      <div class="fs-kol fs-rosa" style="background:#fdf2f8;border:2px solid #db2777">
+        <div class="fs-hode">Cyanid</div>
+        <a class="fs-boks" href="#brannroyk" data-gaa="brannroyk">
+          <strong>Ulmebrann, polyuretan, tekstiler, bil/båt/tog</strong>
+          <span>Bevissthetstap, kramper, sirkulasjonssvikt. <span class="kilde-tag">EQS 26735</span> <span class="kilde-tag">Hdir 3.2.10</span></span>
+        </a>
+        <div class="fs-pil">↓</div>
+        <a class="fs-boks" href="#brannroyk" data-gaa="brannroyk">
+          <strong>Laktat &gt;10 mmol/L</strong>
+          <span>Sterkt mistenkelig selv ved lett forhøyet COHb. Høy laktat i forhold til COHb: tenk cyanid. <span class="kilde-tag">EQS 26735</span> <span class="kilde-tag">Hdir 3.2.2</span></span>
+        </a>
+        <div class="fs-pil">↓</div>
+        <a class="fs-boks" href="#brannroyk" data-gaa="brannroyk">
+          <strong>Hydroksokobalamin (Cyanokit) 5 g i.v.</strong>
+          <span>Ved den minste mistanke. Kan gjentas. Finnes i akuttmottaket. <span class="kilde-tag">EQS 26735</span> <span class="kilde-tag">Hdir 3.2.2 [1C]</span></span>
+        </a>
+      </div>
+
+      <div class="fs-kol fs-bla" style="background:#eff6ff;border:2px solid var(--mellomblå)">
+        <div class="fs-hode">Irriterende gasser</div>
+        <a class="fs-boks" href="#irriterende" data-gaa="irriterende">
+          <strong>Høy vannløselighet</strong>
+          <span>Ammoniakk, klor (middels), SO<sub>2</sub>, HCl. Raske symptomer i øyne og øvre luftveier. <span class="kilde-tag">EQS 28260</span></span>
+        </a>
+        <div class="fs-pil">↓</div>
+        <a class="fs-boks" href="#irriterende" data-gaa="irriterende">
+          <strong>Lav vannløselighet</strong>
+          <span>Nitrøse gasser, fosgen, ozon. Få symptomer initialt, lungeødem etter timer. <span class="kilde-tag">EQS 28260</span> <span class="kilde-tag">Hdir 3.2.3</span></span>
+        </a>
+        <div class="fs-pil">↓</div>
+        <a class="fs-boks" href="#irriterende" data-gaa="irriterende">
+          <strong>Bronkodilatator, O<sub>2</sub>, ev. steroider</strong>
+          <span>Halvsittende, hvile. Forsiktig med væske. Ikke diuretika ved lungeødem. <span class="kilde-tag">EQS 28260</span></span>
+        </a>
+      </div>
+    </div>
+
+    <div class="fs-pil">↓</div>
+    <a class="fs-slutt" href="#observasjon" data-gaa="observasjon">
+      <strong>4. Observasjonstid og utskrivning</strong><br>
+      Bevissthetstap, symptomer, obstruktive funn eller usikker gass: innlegg minst 24 timer. Lite vannløselig gass uten symptomer: minst 12 timer. Skriftlig informasjon ved utskrivning: åpen retur, unngå fysisk anstrengelse. <span class="kilde-tag">EQS 26735</span> <span class="kilde-tag">EQS 28260</span><br>
+      <span style="font-weight:600;color:var(--mellomblå)">Åpne observasjonsvelgeren →</span>
+    </a>
+  </section>
+
+  <!-- ============ BRANNRØYK ============ -->
+  <section class="fane" id="brannroyk" aria-label="Brannrøyk, CO og cyanid" hidden>
+    <h2 class="seksjonstit">Brannrøyk, CO og cyanid</h2>
+
+    <h3>Brannrøyk</h3>
+    <p>Brannrøyk er en blanding av gasser og partikler (&lt;1 µm), sot og uforbrente stoffer, og kan inneholde tusenvis av forbindelser. CO er alltid til stede. I tillegg kan det være irriterende gasser (ammoniakk, nitrøse gasser, SO<sub>2</sub>, HCl, fosgen), cyanid ved brann i ull, silke, plast, møbler og isolasjon (polyuretan), og H<sub>2</sub>S. <span class="kilde-tag">Hdir 3.2.10</span></p>
+    <p>Mekanismene er luftveisirritasjon, hypoksi, termisk skade (vanligvis over larynx) og systemisk toksisitet (oftest CO, sjeldnere cyanid). Under larynx er kjemisk slimhinneskade vanligere enn termisk skade. <span class="kilde-tag">Hdir 3.2.10</span> <span class="kilde-tag">EQS 28260</span></p>
+    <div class="info"><strong>Markører for alvorlighet:</strong> bevissthetstap eller kramper i forløpet, sotomfang i munnhule og svelg, obstruktive lungefysikalia og sterkt avvikende blodgass (COHb og laktat). <span class="kilde-tag">Hdir 3.2.10</span></div>
+
+    <h3>Kartlegging</h3>
+    <ul>
+      <li>Hvor var brannen, og hva brant (komfyr, møbler, plast, tekstiler)? Tett rom eller god lufttilgang? Ulmebrann eller flammebrann? <span class="kilde-tag">EQS 26735</span></li>
+      <li>Hvor lenge var pasienten eksponert i lukket rom? Var luftveiene beskyttet? Var pasienten bevisstløs, og hvor lenge? <span class="kilde-tag">EQS 26735</span></li>
+      <li>Andre gasser enn CO og cyanid? Brannvesenet på stedet kan gi informasjon om gasser og egenskaper. <span class="kilde-tag">EQS 26735</span> <span class="kilde-tag">EQS 28260</span></li>
+      <li>Arbeidsulykke? Ble verneutstyr brukt? Vurder melding til Arbeidstilsynet (ikke akutt). <span class="kilde-tag">EQS 26735</span></li>
+      <li>Mistanke om brannstiftelse eller suicidforsøk? Ta medikament- og rusanalyser. <span class="kilde-tag">EQS 26735</span></li>
+      <li>Gravide og barn? Røykeanamnese og kjent obstruktiv lungesykdom? <span class="kilde-tag">EQS 26735</span></li>
+    </ul>
+
+    <h3>Undersøkelser</h3>
+    <ul>
+      <li>ABC og GCS. Sot i ansikt, munn- og nesehule, blemmer og sår (fotografer med samtykke). Respirasjon: besværet, obstruktiv, hoste med ekspektorat? Hudfarge og brannskader. <span class="kilde-tag">EQS 26735</span></li>
+      <li><strong>Arteriell blodgass er obligat ved alle inhalasjonsskader:</strong> acidose (grad, type), COHb, pO<sub>2</sub>, pCO<sub>2</sub>, laktat. <span class="kilde-tag">EQS 26735</span></li>
+      <li>Pulsoksymetri skiller ikke COHb fra oksyhemoglobin og viser falskt normal metning. <span class="kilde-tag forslag">Forslag</span></li>
+      <li>Røntgen thorax (fortetninger, ødem, ARDS). Blodprøver er lite spesifikke akutt. <span class="kilde-tag">EQS 26735</span></li>
+    </ul>
+
+    <h3>Generell behandling</h3>
+    <div class="tabell-wrap"><table>
+      <thead><tr><th>Tiltak</th><th>Dosering og merknad</th><th>Kilde</th></tr></thead>
+      <tbody>
+        <tr><td>Oksygen</td><td>100 % på tett maske med reservoar (15 L/min). Kols med retensjonstendens: kort tid med høy flow for å lufte ut CO, deretter 1–2 L/min og kontinuerlig overvåkning.</td><td><span class="kilde-tag">EQS 26735</span> <span class="kilde-tag">Hdir 3.2.2 [1B]</span></td></tr>
+        <tr><td>Bronkodilatator</td><td>Salbutamol 2,5–5 mg på forstøver, inntil 8 ganger per døgn. Ved obstruktivitet eller stridor.</td><td><span class="kilde-tag">EQS 26735</span> <span class="kilde-tag">Hdir 3.2.10 [1D]</span></td></tr>
+        <tr><td>Inhalasjonssteroid</td><td>Budesonid (Pulmicort) 200 µg × 2 på forstøver ved tydelig obstruksjon eller kjent obstruktiv lungesykdom.</td><td><span class="kilde-tag">EQS 26735</span></td></tr>
+        <tr><td>Systemisk steroid</td><td>Prednisolon 60 mg, eller metylprednisolon (Solu-Medrol) 40 mg × 3 ved kritisk syk pasient med alvorlig obstruksjon. Lite dokumentert effekt.</td><td><span class="kilde-tag">EQS 26735</span> <span class="kilde-tag">Hdir 3.2.10 [1C]</span></td></tr>
+        <tr><td>Hvile</td><td>Unngå fysisk aktivitet etter eksponering.</td><td><span class="kilde-tag">Hdir 3.2.10</span></td></tr>
+      </tbody>
+    </table></div>
+    <p class="mb-avvik"><span class="kilde-tag mb">Ulikt i Hdir</span> Hdir sier at glukokortikoider gis «enkelte ganger ved alvorlige symptomer» [1C], uten dose. Ved etseskader etter peroralt inntak frarådes kortikosteroider [1B].</p>
+
+    <h3>Karbonmonoksid (CO)</h3>
+    <p>Smak- og fargeløs, ikke-irriterende gass. CO binder hemoglobin langt sterkere enn O<sub>2</sub>, hemmer mitokondriene og gir direkte CNS-skade. Føtalt hemoglobin binder CO enda sterkere, så fosteret får høyere COHb enn mor. <span class="kilde-tag">EQS 26735</span> <span class="kilde-tag">Hdir 3.2.2</span></p>
+    <p><strong>Klinikk:</strong> hodepine, svimmelhet, forvirring, uro, lett hyperventilering, brystsmerter. Deretter takykardi, dyspné, koma, arytmier og hjerteinfarkt. Blek eller svakt rødlig hud. <span class="kilde-tag">Hdir 3.2.2</span></p>
+    <p><strong>Behandling:</strong> 100 % oksygen er viktigst. <span class="kilde-tag">EQS 26735</span> <span class="kilde-tag">Hdir 3.2.2 [1B]</span></p>
+    <div class="info">
+      <strong>Hyperbar oksygenbehandling (HBO).</strong> Lite dokumentert i akuttforløpet, men kan redusere nevrologiske senskader. Veiledende indikasjoner: <span class="kilde-tag">EQS 26735</span>
+      <ul>
+        <li>Gravide med COHb &gt;12 %</li>
+        <li>Bevisstløse med høy COHb (sikker CO-forgiftning som årsak)</li>
+        <li>COHb &gt;25 %</li>
+      </ul>
+      Ved tvil: kontakt bakvakt lungemedisin og hyperbarvakt. Trykkammer for akuttbehandling finnes ved Haukeland universitetssykehus, Oslo universitetssykehus og Universitetssykehuset Nord-Norge. Kontakt alltid CBRNE-senteret (OUS) for råd. <span class="kilde-tag">Hdir 2.10.5 [1D]</span>
+    </div>
+    <p class="mb-avvik"><span class="kilde-tag mb">Ulikt i Hdir</span> EQS 26735 nevner Haukeland (Håkonsvern) og Ullevål (Forsvarets forskningsinstitutt, Kjeller). Hdir nevner OUS, Haukeland og UNN Tromsø, og anbefaler bare å «vurdere» trykkammer [1D] uten COHb-grenser.</p>
+    <p class="fotnote">Litteratur: en randomisert studie (Weaver et al., NEJM 2002) fant færre kognitive senfølger etter HBO. Inklusjonskriterier for høy risiko der var blant annet bevissthetstap, COHb ≥25 %, alder ≥36 år og eksponering ≥24 timer. <span class="kilde-tag forslag">Forslag</span></p>
+    <p><strong>Senfølger:</strong> nevropsykiatriske senfølger (parestesier, konsentrasjons- og hukommelsesvansker) hos 10–30 % av alvorlige tilfeller, særlig etter bevissthetstap. Ca. en tredjedel av disse er irreversible. Målt COHb korrelerer dårlig med senfølger. <span class="kilde-tag">EQS 26735</span> <span class="kilde-tag">Hdir 3.2.2</span></p>
+
+    <h3>Cyanid (HCN)</h3>
+    <p>Hemmer energiomsetningen i mitokondriene og kan gi respirasjonsstans raskt. Ses ofte sammen med CO, særlig ved ulmebrann og brann i tekstiler og polyuretan. <span class="kilde-tag">EQS 26735</span> <span class="kilde-tag">Hdir 3.2.2</span></p>
+    <p><strong>Klinikk:</strong> hodepine, kvalme, store pupiller, lufthunger, sløret bevissthet. Deretter arytmier, laktacidose og hypotensjon. Ved høye konsentrasjoner: kramper og bevisstløshet. Lyserød hud og liten forskjell mellom venøs og arteriell O<sub>2</sub>-metning. «Cherry lips». <span class="kilde-tag">Hdir 3.2.2</span> <span class="kilde-tag">EQS 26735</span></p>
+    <div class="obs"><strong>Laktat &gt;10 mmol/L</strong> er sterkt mistenkelig på cyanidforgiftning, selv ved lett forhøyet COHb. Svært høy laktat i forhold til COHb: tenk cyanid. <span class="kilde-tag">EQS 26735</span> <span class="kilde-tag">Hdir 3.2.2</span></div>
+    <div class="tabell-wrap"><table>
+      <thead><tr><th>Antidot</th><th>Dosering</th><th>Kilde</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Hydroksokobalamin (Cyanokit)</strong>, førstevalg</td><td>Voksne 5 g i.v., kan gjentas. Barn 70 mg/kg over 15 min (maks 5 g). Gir rødfarget urin og kroppsvæsker og forstyrrer flere blodprøver, også SaO<sub>2</sub>. Ta blodprøver før dosen hvis mulig. Finnes i akuttmottaket.</td><td><span class="kilde-tag">Hdir 3.2.2 [1C]</span> <span class="kilde-tag">EQS 26735</span></td></tr>
+        <tr><td>Natriumtiosulfat, alternativ</td><td>Voksne 12 g langsomt i.v. over 5–10 min. Halv dose kan gjentas etter 30–60 min. Barn 400 mg/kg (maks 12 g).</td><td><span class="kilde-tag">Hdir 3.2.2 [1D]</span></td></tr>
+      </tbody>
+    </table></div>
+    <p class="mb-avvik"><span class="kilde-tag mb">Ulikt i Hdir</span> EQS 26735 skriver «Cyanokit iv 5 mg». Riktig dose er <strong>5 g</strong> (Hdir). Dette er trolig en skrivefeil i EQS som bør rettes. EQS nevner ikke natriumtiosulfat.</p>
+
+    <h3>Hydrogensulfid (H<sub>2</sub>S)</h3>
+    <p>Lukter råtne egg (lukten forsvinner ved høye konsentrasjoner). Dannes i gjødselkjellere. Sterkt slimhinneirriterende, kan gi plutselig koma («knockdown») og respirasjonsstans. Kjemisk pneumonitt og lungeødem kan komme etter timer. Behandling: O<sub>2</sub>, frie luftveier, bronkodilatator, ev. steroider. <span class="kilde-tag">Hdir 3.2.2 [1C]</span></p>
+
+    <h3>Brannskader og inhalasjonsskade</h3>
+    <ul>
+      <li>Vær særlig oppmerksom på luftveier ved forbrenning i ansiktet, svidde nesehår, sot i nese og munn, hvesende eller anstrengt respirasjon og cyanose. Slimhinneødem kan gi respirasjonssvikt i løpet av få timer. Intubasjon kan bli teknisk vanskelig. <span class="kilde-tag">Hdir 7.1</span></li>
+      <li>Alvorlige brannskader behandles sentralt ved Brannskadeavdelingen, Haukeland universitetssykehus, etter avtale. <span class="kilde-tag">Hdir 7.1</span></li>
+      <li>Bevissthetstap eller sjokk få minutter etter skaden har vanligvis annen årsak enn brannskaden (CO, cyanid, traume). <span class="kilde-tag">Hdir 7.1</span></li>
+    </ul>
+  </section>
+
+  <!-- ============ IRRITERENDE ============ -->
+  <section class="fane" id="irriterende" aria-label="Irriterende gasser" hidden>
+    <h2 class="seksjonstit">Irriterende gasser</h2>
+    <p>Irriterende gasser skader slimhinnene lokalt og kan gi kjemisk trakeobronkitt, toksisk lungeødem og ARDS. De skiller seg fra CO og cyanid ved direkte lungetoksisitet og fare for forsinket lungeskade. Skadeomfanget avhenger av vannløselighet, reaktivitet, konsentrasjon, eksponeringstid, partikkelstørrelse og pasientens egen risiko (kols, astma, røyking). <span class="kilde-tag">EQS 28260</span></p>
+
+    <h3>Gassegenskaper</h3>
+    <div class="tabell-wrap"><table>
+      <thead><tr><th>Egenskap</th><th>Betydning</th></tr></thead>
+      <tbody>
+        <tr><td>Høy vannløselighet</td><td>Raske symptomer fra øyne og nese som får pasienten til å fjerne seg. Lite perifer skade.</td></tr>
+        <tr><td>Lav vannløselighet</td><td>Inhaleres dypt uten irritasjon. Kan gi betydelig alveolær skade og lungeødem etter timer.</td></tr>
+        <tr><td>Partikkelstørrelse</td><td>Store partikler krever stor kraft (eksplosjon) for å nå nedre luftveier. Små, reaktive partikler kan gi betydelig skade.</td></tr>
+        <tr><td>Eksponeringstid</td><td>Lang eksponering for lite vannløselig gass med små partikler gir stor skade.</td></tr>
+      </tbody>
+    </table></div>
+    <p class="fotnote"><span class="kilde-tag">EQS 28260</span></p>
+
+    <h3>Vanlige gasser</h3>
+    <div class="tabell-wrap"><table>
+      <thead><tr><th>Gass</th><th>Vannløselighet</th><th>Typisk kilde</th><th>Klinikk og behandling</th><th>Kilde</th></tr></thead>
+      <tbody>
+        <tr><td>Ammoniakk</td><td>Høy</td><td>Landbruk, kjøleanlegg, industri</td><td>Stikkende lukt (salmiakk). Slimhinneirritasjon, øvre luftveier. Grundig øyeskylling, O<sub>2</sub>, symptomatisk.</td><td><span class="kilde-tag">Hdir 3.2.3 [1C]</span></td></tr>
+        <tr><td>Klorgass</td><td>Middels</td><td>Svømmehall, vannrensing, blanding av rengjøringsmidler</td><td>Gulgrønn, stikkende lukt. Fuktig klut for nese og munn ved evakuering. Øyeskylling, O<sub>2</sub>, ev. kortikosteroider [2D].</td><td><span class="kilde-tag">Hdir 3.2.3</span></td></tr>
+        <tr><td>Nitrøse gasser (NO<sub>x</sub>)</td><td>Lav</td><td>Sveising, silo («silo filler's lung»), sprengning, brann</td><td>Lungeødem etter flere timer. Bronkodilatator, ev. kortikosteroider, symptomatisk.</td><td><span class="kilde-tag">Hdir 3.2.3 [1C]</span> <span class="kilde-tag">EQS 28260</span></td></tr>
+        <tr><td>Fosgen</td><td>Lav</td><td>Kjemisk industri, brann i klorholdig plast, stridsmiddel</td><td>Ofte lite symptomer først, lungeødem etter timer. Som nitrøse gasser.</td><td><span class="kilde-tag">Hdir 3.2.3</span> <span class="kilde-tag">EQS 28260</span></td></tr>
+        <tr><td>Ozon</td><td>Lav</td><td>Sveising, desinfeksjon, kopimaskiner</td><td>Hoste ved høye konsentrasjoner (&gt;0,6 ppm). Lungeødem kan komme etter timer. Øyeskylling, støttebehandling.</td><td><span class="kilde-tag">Hdir 3.2.3</span></td></tr>
+        <tr><td>Tåregass, pepperspray, kloropikrin</td><td>–</td><td>Politi, villet spredning</td><td>Øyne og luftveier. Fjernes fra området, øyeskylling.</td><td><span class="kilde-tag">Hdir 3.2.3 [1D]</span></td></tr>
+        <tr><td>Syrer og baser (damp)</td><td>Varierer</td><td>Industri, laboratorium</td><td>Oftest øvre luftveier. Behandles som irriterende gasser.</td><td><span class="kilde-tag">Hdir 3.2.8</span></td></tr>
+        <tr><td>Hydrogenfluorid (HF)</td><td>Høy</td><td>Industri, glassetsing</td><td>Hoste, dyspné. Systemisk hypokalsemi og arytmier. Kan inhalere Calcium-Sandoz + vann (1:3) på forstøver. EKG-monitorering.</td><td><span class="kilde-tag">Hdir 3.2.8 [1C]</span></td></tr>
+      </tbody>
+    </table></div>
+    <p class="fotnote">Vannløselighet for de enkelte gassene er lagt til fra lærebøker og er ikke oppgitt i tabellform i Hdir eller EQS. <span class="kilde-tag forslag">Forslag</span></p>
+
+    <h3>Klinisk undersøkelse</h3>
+    <ul>
+      <li>ABC og GCS. Sot i ansikt og hals, blemmer, sår eller sot i munn- og nesehule. <span class="kilde-tag">EQS 28260</span></li>
+      <li><strong>Obstruksjon i øvre luftveier: tilkall anestesi raskt</strong> for vurdering av intubasjon. <span class="kilde-tag">EQS 28260</span></li>
+      <li>Respirasjon (besværet, obstruktiv), ekspektorat og farge, auskultasjon, hudfarge. <span class="kilde-tag">EQS 28260</span></li>
+      <li>Arteriell blodgass (hypoksi, acidose, COHb). Røntgen thorax <strong>daglig</strong>, fordi forandringene ofte kommer først etter 1–2 døgn. <span class="kilde-tag">EQS 28260</span></li>
+    </ul>
+
+    <h3>Behandling</h3>
+    <div class="tabell-wrap"><table>
+      <thead><tr><th>Tiltak</th><th>Detaljer</th><th>Kilde</th></tr></thead>
+      <tbody>
+        <tr><td>Dekontaminering</td><td>Ta av eksponerte klær. Skyll øyne og hud.</td><td><span class="kilde-tag">EQS 28260</span> <span class="kilde-tag">Hdir 2.11</span></td></tr>
+        <tr><td>Leie og ro</td><td>Hvile, ev. sedering. Halvsittende stilling.</td><td><span class="kilde-tag">EQS 28260</span></td></tr>
+        <tr><td>Oksygen</td><td>5–10 L/min på maske ved betydelige plager, 1–4 L/min på nesekateter ved lette plager. Styr etter metning. Forsiktighet ved kols og CO<sub>2</sub>-retensjon.</td><td><span class="kilde-tag">EQS 28260</span></td></tr>
+        <tr><td>Bronkodilatator</td><td>Salbutamol og ipratropium på forstøver, ev. teofyllin.</td><td><span class="kilde-tag">EQS 28260</span> <span class="kilde-tag">Hdir 3.2.3 [1C]</span></td></tr>
+        <tr><td>Steroider</td><td>Inhalasjonssteroider. Systemisk metylprednisolon 20–40 mg × 3 ved alvorlig skade eller påvirket pasient.</td><td><span class="kilde-tag">EQS 28260</span></td></tr>
+        <tr><td>Lungeødem</td><td>CPAP. Ved respiratorbehandling: lave tidalvolum (6–9 mL/kg i EQS). <strong>Ikke diuretika.</strong> Forsiktig væskebehandling.</td><td><span class="kilde-tag">EQS 28260</span></td></tr>
+        <tr><td>Sekret</td><td>Suging ved behov. Lungefysioterapi mot sekretstagnasjon og atelektaser, ev. acetylcystein.</td><td><span class="kilde-tag">EQS 28260</span></td></tr>
+        <tr><td>Antibiotika</td><td>Bare ved klinisk infeksjon.</td><td><span class="kilde-tag">EQS 28260</span></td></tr>
+      </tbody>
+    </table></div>
+    <p class="fotnote">Lungebeskyttende ventilasjon ved ARDS i dag er 4–8 mL/kg predikert kroppsvekt. Tallet 6–9 mL/kg i EQS bør oppdateres ved revisjon. <span class="kilde-tag forslag">Forslag</span></p>
+  </section>
+
+  <!-- ============ OBSERVASJON ============ -->
+  <section class="fane" id="observasjon" aria-label="Observasjonstid" hidden>
+    <h2 class="seksjonstit">Observasjonstid og utskrivning</h2>
+
+    <div class="kalk" id="obs-kalk">
+      <h3>Observasjonsvelger</h3>
+      <p class="fotnote">Velgeren er en sammenstilling av reglene i EQS 26735 og 28260, laget av Claude. Den er ikke et offisielt verktøy. <span class="kilde-tag forslag">Forslag</span></p>
+      <fieldset><legend>Eksponering</legend>
+        <label><input type="radio" name="eksp" value="co" checked> Brannrøyk eller CO, ingen mistanke om andre gasser</label>
+        <label><input type="radio" name="eksp" value="hoy"> Irriterende gass med høy vannløselighet (ammoniakk, klor, SO<sub>2</sub>, HCl)</label>
+        <label><input type="radio" name="eksp" value="lav"> Irriterende gass med lav vannløselighet (nitrøse gasser, fosgen, ozon)</label>
+        <label><input type="radio" name="eksp" value="ukjent"> Usikker eller ukjent gass, eller brann med mulige andre gasser (industri, plast)</label>
+      </fieldset>
+      <fieldset><legend>Klinikk</legend>
+        <label><input type="checkbox" id="o-lob"> Bevissthetstap (også forbigående)</label>
+        <label><input type="checkbox" id="o-sympt"> Luftveissymptomer etter eksponeringen (dyspné, hoste, stridor, hvesing)</label>
+        <label><input type="checkbox" id="o-obstr"> Obstruktive funn eller kjent obstruktiv lungesykdom</label>
+        <label><input type="checkbox" id="o-unorm"> Unormal blodgass eller røntgen thorax</label>
+      </fieldset>
+      <fieldset><legend>Blodgass</legend>
+        <div class="kalk-rad">
+          <label>COHb (%) <input type="number" id="o-cohb" min="0" max="80" step="0.1"></label>
+          <label>Laktat (mmol/L) <input type="number" id="o-lakt" min="0" max="30" step="0.1"></label>
+          <label><input type="checkbox" id="o-grav"> Gravid</label>
+        </div>
+      </fieldset>
+      <div id="obs-res" class="info" aria-live="polite"></div>
+    </div>
+
+    <h3>Brannrøyk, CO og cyanid <span class="kilde-tag">EQS 26735</span></h3>
+    <ul>
+      <li>CO og cyanid er ikke direkte lungetoksiske og gir ikke forsinket lungeskade.</li>
+      <li>Våken pasient uten bevissthetstap, med lite eller ingen symptomer og normal blodgass: observer noen timer før hjemreise.</li>
+      <li>Bevissthetstap, selv om pasienten nå er våken og fremstår upåvirket: innlegg 24 timer.</li>
+      <li>Tydelige obstruktive funn eller underliggende lungesykdom: innlegg 24 timer (vanlig sengepost eller observasjonsenhet).</li>
+      <li>Tvil om eksponering for andre gasser enn CO og cyanid: fare for forsinkede lungesymptomer, innlegg 24 timer.</li>
+    </ul>
+
+    <h3>Irriterende gasser <span class="kilde-tag">EQS 28260</span></h3>
+    <div class="tabell-wrap"><table>
+      <thead><tr><th>Situasjon</th><th>Lav vannløselighet (nitrøse gasser, fosgen)</th><th>Andre irriterende gasser</th></tr></thead>
+      <tbody>
+        <tr><td>Ingen symptomer</td><td>Observer i sykehus minst 12 timer. Utskrivning hvis røntgen thorax, klinisk undersøkelse og blodgass er normale etter 12 timer.</td><td>Kan observeres hjemme ved lite eller beskjedne symptomer.</td></tr>
+        <tr><td>Tvil</td><td>Som over</td><td>Sykehus med røntgen thorax og blodgass. Observer 6–12 timer.</td></tr>
+        <tr><td>Symptomer etter eksponering</td><td>Minst 24 timer i sykehus (lang latens før ARDS)</td><td>Minst 24 timer i sykehus</td></tr>
+      </tbody>
+    </table></div>
+    <p class="mb-avvik"><span class="kilde-tag mb">Ulikt i Hdir</span> Hdir sier at pasienter med symptomer bare fra øvre luftveier etter brannrøyk ofte kan se an situasjonen hjemme (3.2.10), og at innleggelse som hovedregel skal skje ved symptomgivende eksponering for C-agens (2.10.5). Hdir angir ingen faste observasjonstider.</p>
+
+    <h3>Skriftlig informasjon ved utskrivning</h3>
+    <ul>
+      <li>Åpen retur til akuttmottaket ved symptomer første døgn. <span class="kilde-tag">EQS 26735</span> <span class="kilde-tag">EQS 28260</span></li>
+      <li>Unngå fysisk anstrengelse og trening: minst 24 timer etter irriterende gasser, 3–4 dager etter inhalasjonsskade. <span class="kilde-tag">EQS 28260</span> <span class="kilde-tag">EQS 26735</span></li>
+      <li>Kontakt lege ved luftveissymptomer etter 24 timer. <span class="kilde-tag">EQS 26735</span></li>
+    </ul>
+  </section>
+
+  <!-- ============ BRONKOSKOPI ============ -->
+  <section class="fane" id="bronkoskopi" aria-label="Bronkoskopi og senfølger" hidden>
+    <h2 class="seksjonstit">Bronkoskopi og senfølger</h2>
+
+    <h3>Bronkoskopi</h3>
+    <ul>
+      <li>Gjøres første døgn ved alvorlig påvirkning, for å bekrefte diagnosen og vurdere prognose. <span class="kilde-tag">EQS 28260</span></li>
+      <li>Erytem, ødem, sot og økt sekret tyder på skade i nedre luftveier. Hvit, devitalisert slimhinne (nekrose) ses ved alvorlig skade. BAL viser nøytrofili. <span class="kilde-tag">EQS 28260</span></li>
+      <li>Diagnosen inhalasjonsskade stilles ut fra anamnese, kliniske funn og bronkoskopifunn. <span class="kilde-tag">EQS 28260</span></li>
+      <li>Hos intubert pasient kan bronkoskopi også brukes til å fjerne sot, slimplugger og avstøtt slimhinne. <span class="kilde-tag forslag">Forslag</span></li>
+    </ul>
+
+    <h3>Bronkoskopisk gradering (AIS)</h3>
+    <p class="fotnote">Abbreviated Injury Score etter Endorf og Gamelli (J Burn Care Res 2007). Brukes i brannskademiljøer. Ikke omtalt i EQS eller Hdir. <span class="kilde-tag forslag">Forslag</span></p>
+    <div class="tabell-wrap"><table>
+      <thead><tr><th>Grad</th><th>Funn</th></tr></thead>
+      <tbody>
+        <tr><td>0 Ingen</td><td>Ingen sot, erytem, ødem, bronkoré eller obstruksjon</td></tr>
+        <tr><td>1 Lett</td><td>Små eller flekkvise områder med erytem og sot i proksimale eller distale bronkier</td></tr>
+        <tr><td>2 Moderat</td><td>Moderat erytem, sot, bronkoré, med eller uten obstruksjon av bronkier</td></tr>
+        <tr><td>3 Alvorlig</td><td>Uttalt inflammasjon med skjør slimhinne, mye sot, bronkoré, obstruksjon</td></tr>
+        <tr><td>4 Massiv</td><td>Avstøtning av slimhinne, nekrose, obliterasjon av lumen</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>Senfølger</h3>
+    <ul>
+      <li><strong>RADS</strong> (reactive airways dysfunction syndrome): astmalignende tilstand etter én enkelt eksponering med akutte luftveissymptomer. Behandles ofte med høydose inhalasjonssteroider over tid. <span class="kilde-tag">EQS 26735</span></li>
+      <li>Pasienter med lungeskade etter irriterende gasser skal følges poliklinisk. <span class="kilde-tag">EQS 28260</span></li>
+      <li>Nevropsykiatriske senfølger etter CO-forgiftning: se fanen Brannrøyk, CO og cyanid. <span class="kilde-tag">EQS 26735</span></li>
+      <li>Forslag til poliklinisk kontroll etter 4–8 uker: spirometri med reversibilitet, diffusjonskapasitet, ev. metakolintest og CT thorax ved vedvarende symptomer. Andre senfølger er bronkiolitis obliterans og bronkiektasier. Vurder yrkessykdom og meldeplikt ved arbeidsulykke. <span class="kilde-tag forslag">Forslag</span></li>
+    </ul>
+  </section>
+
+  <!-- ============ KJEMIKALIER ============ -->
+  <section class="fane" id="kjemikalier" aria-label="Andre kjemikalier og antidoter" hidden>
+    <h2 class="seksjonstit">Andre kjemikalier og antidoter</h2>
+    <p>Kjemiske hendelser gir raske symptomer. Symptomer som kommer meget raskt etter eksponering skyldes vanligvis kjemikalier (C) og ikke B- eller RN-agens. Engstelse kan også gi symptomer. <span class="kilde-tag">Hdir 2.10.1</span></p>
+    <div class="info"><strong>Generelt ved kjemisk eksponering:</strong> evakuer fra hot zone og start behandling. Beskyttelsesutstyr ved mulig ytre forurensning. Minimumsdekontaminering. Stabiliser luftveier, kontroller blødning, i.v. væske ved behov. Vurder årsak, gi antidot hvis indisert, revurder og søk ekspertråd. <span class="kilde-tag">Hdir 3.1</span></div>
+
+    <div class="tabell-wrap"><table>
+      <thead><tr><th>Agens</th><th>Klinikk</th><th>Behandling og antidot</th><th>Kilde</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Nervegass og organofosfater</strong></td><td>Kolinerg krise: bronkospasme, bronkialsekresjon, lungeødem (svarer ikke på hjertesviktbehandling), bradykardi, miose, kramper, koma</td><td>Atropin før oksygen: 2 mg i.v., doble hvert 5–10 min til tørre lunger, puls &gt;80 og systolisk BT &gt;80 (maks 8–10 mg per dose), deretter infusjon. Obidoksim 4 mg/kg langsomt i.v., deretter 0,5 mg/kg/t. Diazepam 10 mg i.v. ved alvorlig forgiftning og kramper. Autoinjektor hvis tilgjengelig.</td><td><span class="kilde-tag">Hdir 3.2.1 [1B–1C]</span></td></tr>
+        <tr><td><strong>Cyanid</strong></td><td>Se fanen Brannrøyk, CO og cyanid</td><td>Hydroksokobalamin 5 g i.v.</td><td><span class="kilde-tag">Hdir 3.2.2 [1C]</span></td></tr>
+        <tr><td><strong>Opioidaerosol (fentanyl, karfentanil)</strong></td><td>Miose, respirasjonsdepresjon, koma</td><td>O<sub>2</sub> og ventilasjon. Nalokson 0,2–0,4 mg i.m. eller i.v., gjentas til effekt. Ingen kontaminering via klær.</td><td><span class="kilde-tag">Hdir 3.2.4 [1A]</span></td></tr>
+        <tr><td><strong>O<sub>2</sub>-fortrengende gasser</strong> (CO<sub>2</sub>, N<sub>2</sub>, propan, metan)</td><td>Hypoksi. CO<sub>2</sub> gir også akutt acidose. Eksplosjonsfare</td><td>O<sub>2</sub>, ev. assistert ventilasjon</td><td><span class="kilde-tag">Hdir 3.2.5</span></td></tr>
+        <tr><td><strong>Sennepsgass, lewisitt</strong></td><td>Øyne, hud (blemmer etter 4–8 t), luftveier (blødning, nekrose, lungeødem etter 2–24 t), GI. Leukopeni</td><td>Full dekontaminering (mel, såpe og vann). Brannskadebehandling av hud. Symptomatisk. Kontakt CBRNE-senteret.</td><td><span class="kilde-tag">Hdir 3.2.7 [1C]</span></td></tr>
+        <tr><td><strong>Flussyre (HF)</strong></td><td>Etseskade, hypokalsemi, arytmier</td><td>Skylling, kalsiumglukonatgel. Inhalasjon: Calcium-Sandoz 1:3 på forstøver. Kalsium p.o./i.v. ved systemiske effekter. EKG-overvåkning.</td><td><span class="kilde-tag">Hdir 3.2.8 [1C]</span></td></tr>
+        <tr><td><strong>Ricin</strong></td><td>Inhalert: dyspné, hoste, lungeødem, kapillærlekkasje. Død etter 1,5–8 døgn</td><td>Ingen antidot. Støttebehandling som ved alvorlig sepsis. Dekontaminer ved pulver.</td><td><span class="kilde-tag">Hdir 3.2.9 [1D]</span></td></tr>
+        <tr><td><strong>Metanol</strong></td><td>Acidose etter 12–24 t, synsforstyrrelser</td><td>Bikarbonat, fomepizol eller etanol, dialyse, folinsyre. Kontakt Giftinformasjonen.</td><td><span class="kilde-tag">Hdir 3.2.6 [1B]</span></td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>Antidotberedskap</h3>
+    <ul>
+      <li>Sykehuset skal ha antidoter til å behandle inneliggende pasienter i minst 2 behandlingsdøgn, og eget innsatspersonell. Mange antidoter er uregistrerte og har lang leveringstid. <span class="kilde-tag">Hdir 2.12</span></li>
+      <li>Mangler lokalt sykehus en antidot: kontakt CBRNE-senteret via Akuttmedisinsk avdeling, OUS Ullevål. <span class="kilde-tag">Hdir 2.12.2</span></li>
+    </ul>
+  </section>
+
+  <!-- ============ CBRNE ============ -->
+  <section class="fane" id="cbrne" aria-label="CBRNE-beredskap" hidden>
+    <h2 class="seksjonstit">CBRNE-beredskap</h2>
+    <p>CBRNE står for kjemiske (C), biologiske (B), radiologiske (R), nukleære (N) og eksplosive (E) hendelser: ulykker, industriuhell, terror og utbrudd av alvorlig smittsom sykdom. Den nasjonale faglige retningslinjen er normativt bindende for alle som yter organisert helsehjelp ved slike hendelser. <span class="kilde-tag">Hdir 1.1</span></p>
+
+    <h3>Lungelegens rolle ved St. Olavs hospital</h3>
+    <div class="info">
+      <strong>Bakvakt lungemedisin ved beredskapsalarm</strong> <span class="kilde-tag">Handlingskort 2025</span>
+      <ul>
+        <li>Mottar alarm på bakvakttelefonen og bekrefter. Kommuniserer med primærvakt.</li>
+        <li>Har klinikksjefansvar til klinikksjef eller stedfortreder er tilgjengelig.</li>
+        <li>Varsler ansvarlig sykepleier på vakt på MLO (rolle: «ansvarlig sykepleier medisin- og lungeovervåking») og holder vedkommende oppdatert.</li>
+        <li>Avklarer rollefordeling med primærvakt og klinikksjef eller stedfortreder.</li>
+        <li><strong>Ved CBRNE (kjemikalier og respirasjonsproblemer) kan AMK eller akuttlege 1 be om vurdering fra bakvakt lunge.</strong></li>
+        <li>Deltar ev. på beredskapskonferanse via AMK og bidrar ev. med primærtriage i akuttmottaket.</li>
+        <li>Varsles om møte med avdelingsledelsen: statusoppdatering, innkalling eller tilbakeholdelse av personell, frigjøring eller fortetting av senger.</li>
+      </ul>
+    </div>
+
+    <h3>Soner og sikkerhet</h3>
+    <ul>
+      <li>Skadestedet deles i <strong>hot zone</strong> (livsfare), <strong>warm zone</strong> (mulig helsefare) og <strong>cold zone</strong> (trygt). Evakuering fra hot zone prioriteres foran deteksjon av agens. <span class="kilde-tag">Hdir 1.5, 2.7</span></li>
+      <li>Livreddende behandling (ABC, blødningskontroll) prioriteres før deteksjon, forutsatt riktig beskyttelsesutstyr og klarering. <span class="kilde-tag">Hdir 2.10.1 [1D]</span></li>
+      <li>Gravide skal ikke utføre arbeid med eksponering for helseskadelige CBRN-agens. <span class="kilde-tag">Hdir 2.5.2 [1D]</span></li>
+    </ul>
+
+    <h3>Dekontaminering</h3>
+    <ul>
+      <li><strong>Minimumsdekontaminering</strong> (livreddende): fjern klær, sko og ev. langt hår eller skjegg. Klipp av klærne. Rask avspyling hvis mulig. Tilstrekkelig ved livstruende skade (unntak: nervegass og hudgasser). <span class="kilde-tag">Hdir 2.11.2 [1D]</span></li>
+      <li><strong>Standard dekontaminering:</strong> spyling og vask med flytende såpe og lunkent vann. <span class="kilde-tag">Hdir 2.11.2</span></li>
+      <li><strong>Øyeskylling</strong> startes snarest: minst 20 minutter for ikke-etsende stoffer, til lege har vurdert skaden for etsende stoffer. <span class="kilde-tag">Hdir 2.11.2 [1D]</span></li>
+      <li>Triage- og dekontamineringsområde ved akuttmottaket skal ligge minst 10 m fra inngangsdøren. Fremskutt triageteam (1–2 leger, 2 sykepleiere) gir livreddende behandling og triagerer til minimumsdekontaminering, avkledning eller full dekontaminering. Et tverrfaglig team (anestesi, kirurg, indremedisiner) brukes ved mange uavklarte pasienter. <span class="kilde-tag">Hdir 2.11.4 [1D]</span></li>
+      <li>Dekontaminering bør kunne starte senest 15 minutter etter varsling. <span class="kilde-tag">Hdir 2.11</span></li>
+    </ul>
+
+    <h3>Innleggelse og overflytting</h3>
+    <ul>
+      <li>Innleggelse skal som hovedregel skje ved symptomgivende eksponering for C-agens. <span class="kilde-tag">Hdir 2.10.5 [1D]</span></li>
+      <li>Overflytting til OUS Ullevål vurderes ved behov for høysikkerhetsisolering (B), strålemedisin (RN), spesielle antidoter eller trykkammer. Trykkammer finnes også ved Haukeland og UNN. Kontakt alltid CBRNE-senteret. <span class="kilde-tag">Hdir 2.10.5</span></li>
+      <li>Registrer og følg opp symptomfrie eksponerte. <span class="kilde-tag">Hdir 2.10.5</span></li>
+    </ul>
+
+    <h3>Rådgivning</h3>
+    <div class="tabell-wrap"><table>
+      <thead><tr><th>Instans</th><th>Når</th></tr></thead>
+      <tbody>
+        <tr><td>Giftinformasjonen (døgnåpen, 22 59 13 00)</td><td>Råd om forgiftninger, gasser, antidoter og dosering</td></tr>
+        <tr><td>CBRNE-senteret, OUS (via Akuttmedisinsk avdeling, Ullevål)</td><td>Råd om håndtering, behandling, antidoter og overflytting ved CBRNE-hendelser</td></tr>
+        <tr><td>Brannvesenet på stedet</td><td>Hvilke gasser og egenskaper (EQS 28260)</td></tr>
+        <tr><td>Hyperbarvakt, Haukeland eller OUS</td><td>Indikasjon for trykkammer ved CO-forgiftning</td></tr>
+        <tr><td>FHI smittevernvakt</td><td>B-hendelser, posteksponeringsprofylakse</td></tr>
+        <tr><td>Direktoratet for strålevern og atomsikkerhet (DSA)</td><td>Skal alltid varsles ved R/N-hendelser</td></tr>
+      </tbody>
+    </table></div>
+    <p class="fotnote">Telefonnumrene i Hdir er fra 2017. Kontroller dem før bruk. Interne telefonnumre står ikke på denne siden.</p>
+  </section>
+
+  <!-- ============ KILDER ============ -->
+  <section class="fane" id="kilder" aria-label="Kilder og avvik" hidden>
+    <h2 class="seksjonstit">Kilder og avvik</h2>
+
+    <h3>Kilder</h3>
+    <div class="tabell-wrap"><table>
+      <thead><tr><th>Kilde</th><th>Versjon</th><th>Merknad</th></tr></thead>
+      <tbody>
+        <tr><td>EQS 26735: Inhalasjonsskader (CO og cyanid). Lungemedisinsk avdeling, St. Olavs hospital</td><td>Rev. 1.0, gyldig fra 04.09.2014</td><td>Forfatter Vibeke Melby, godkjent av Sigurd Loe Steinshamn. <strong>Revisjonsfrist 23.03.2020 er passert.</strong></td></tr>
+        <tr><td>EQS 28260: Inhalasjon av irriterende gasser. Lungemedisinsk avdeling, St. Olavs hospital</td><td>Rev. 1.0, gyldig fra 04.09.2014</td><td>Samme forfatter og godkjenner. <strong>Revisjonsfrist 23.03.2020 er passert.</strong></td></tr>
+        <tr><td>Handlingskort bakvakt lungemedisin, St. Olavs hospital</td><td>2025</td><td>Intern</td></tr>
+        <tr><td><a href="https://www.helsedirektoratet.no/retningslinjer/handtering-av-cbrne-hendelser-med-personskade" target="_blank" rel="noopener">Helsedirektoratet: Nasjonal faglig retningslinje for håndtering av CBRNE-hendelser med personskade (IS-2593)</a></td><td>April 2017, sist faglig oppdatert 24.04.2017</td><td>Gjeldende versjon per desember 2026. Redaktør Erik Rasmus Nakstad (CBRNE-senteret, OUS). Gjengitt i <a href="https://metodebok.no/bok/cbrne/cbrne-medisin-(hdir)" target="_blank" rel="noopener">Metodebok</a>.</td></tr>
+      </tbody>
+    </table></div>
+
+    <h3>Avvik og forslag til revisjon av EQS</h3>
+    <div class="tabell-wrap"><table>
+      <thead><tr><th>Tema</th><th>EQS</th><th>Hdir 2017 eller litteratur</th><th>Forslag</th></tr></thead>
+      <tbody>
+        <tr><td><strong>Cyanokit-dose</strong></td><td>«5 mg i.v.» (26735)</td><td>5 g i.v., kan gjentas. Barn 70 mg/kg</td><td><strong>Rett til 5 g snarest</strong></td></tr>
+        <tr><td>Alternativ cyanidantidot</td><td>Ikke nevnt</td><td>Natriumtiosulfat 12 g i.v.</td><td>Ta inn</td></tr>
+        <tr><td>Trykkammer</td><td>Haukeland (Håkonsvern), Ullevål (FFI Kjeller). COHb-grenser 12 % (gravid) og 25 %</td><td>OUS, Haukeland, UNN. «Vurder» [1D]. Kontakt CBRNE-senteret</td><td>Oppdater sentre og kontaktvei</td></tr>
+        <tr><td>Steroider</td><td>Prednisolon 60 mg eller metylprednisolon 40 mg × 3 (26735), 20–40 mg × 3 (28260)</td><td>«Enkelte ganger ved alvorlige symptomer» [1C]</td><td>Samordne dosene i de to dokumentene</td></tr>
+        <tr><td>Tidalvolum ved lungeødem</td><td>6–9 mL/kg</td><td>Ikke omtalt. Dagens standard ved ARDS er 4–8 mL/kg PBW</td><td>Oppdater</td></tr>
+        <tr><td>Observasjonstid</td><td>Faste tider: noen timer, 6–12 t, 12 t, 24 t</td><td>Ingen faste tider. Symptomer kun fra øvre luftveier kan ofte observeres hjemme</td><td>Behold EQS-tidene. De er strengere og tydelige</td></tr>
+        <tr><td>Bronkoskopi</td><td>Første døgn ved alvorlig påvirkning</td><td>Ikke omtalt</td><td>Vurder AIS-gradering og bronkoskopisk toalett hos intuberte</td></tr>
+        <tr><td>Dekontaminering</td><td>«Ta av eksponerte klær»</td><td>Minimums- og standarddekontaminering, sone utenfor akuttmottak</td><td>Henvis til sykehusets CBRNE-delplan</td></tr>
+        <tr><td>Oppfølging</td><td>RADS, poliklinisk oppfølging</td><td>Ikke omtalt</td><td>Konkretiser tidspunkt og undersøkelser (spirometri, DLCO)</td></tr>
+        <tr><td>Kilder</td><td>Håndbok i NBC-medisin, UpToDate, BMJ Best Practice, Giftinformasjonen</td><td>Hdir IS-2593 (2017) er nyere og normativt bindende</td><td>Henvis til Hdir-retningslinjen</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+</div>
+
+<footer>
+  Lungemedisinsk avdeling, St. Olavs hospital · Ansvarlig: Håkon Olav Leira · Oppdatert desember 2026<br>
+  Oppslagsside for leger. Erstatter ikke EQS eller nasjonale retningslinjer. Ikke pasientopplysninger på denne siden.
+  <br><a href="https://holeira.github.io/Fagressurser/">Fagressurser</a>
+</footer>
+<script>
+(function(){
+  const knapper = document.querySelectorAll('.faner button');
+  const faner = document.querySelectorAll('section.fane');
+  function vis(id, push){
+    if(!document.getElementById(id) || !document.getElementById(id).classList.contains('fane')) id='flytskjema';
+    faner.forEach(f => f.hidden = (f.id !== id));
+    knapper.forEach(b => b.setAttribute('aria-selected', b.dataset.fane === id ? 'true':'false'));
+    if(push) history.replaceState(null,'','#'+id);
+  }
+  const til = () => window.scrollTo({top: document.querySelector('.faner').offsetTop - 4});
+  knapper.forEach(b => b.addEventListener('click', () => { vis(b.dataset.fane, true); til(); }));
+  document.querySelectorAll('[data-gaa]').forEach(a => a.addEventListener('click', e => { e.preventDefault(); vis(a.dataset.gaa, true); til(); }));
+  vis(location.hash.replace('#','') || 'flytskjema', false);
+  window.addEventListener('hashchange', () => vis(location.hash.replace('#',''), false));
+
+  // Observasjonsvelger (Forslag, etter EQS 26735 og 28260)
+  const k = document.getElementById('obs-kalk'), r = document.getElementById('obs-res');
+  const tall = id => { const v = parseFloat(String(document.getElementById(id).value).replace(',','.')); return isNaN(v) ? null : v; };
+  const på = id => document.getElementById(id).checked;
+  function obs(){
+    const e = k.querySelector('input[name=eksp]:checked').value;
+    const lob = på('o-lob'), sy = på('o-sympt'), ob = på('o-obstr'), un = på('o-unorm'), gr = på('o-grav');
+    const co = tall('o-cohb'), la = tall('o-lakt');
+    let tid, grunn = [], tiltak = [];
+    if(e === 'co'){
+      if(lob){ tid = 'Innlegg 24 timer'; grunn.push('bevissthetstap'); }
+      if(ob){ tid = 'Innlegg 24 timer'; grunn.push('obstruktive funn eller lungesykdom'); }
+      if(sy || un){ tid = tid || 'Innlegg til observasjon (EQS angir ingen tid, vurder 24 timer)'; grunn.push(sy ? 'symptomer' : 'unormal blodgass eller røntgen'); }
+      if(!tid){ tid = 'Observer noen timer i akuttmottaket, deretter hjem med skriftlig informasjon'; grunn.push('våken, uten bevissthetstap, lite symptomer og normal blodgass'); }
+      tiltak.push('Hjem: unngå fysisk anstrengelse i 3–4 dager, åpen retur første døgn');
+    } else if(e === 'lav'){
+      if(sy || lob || un){ tid = 'Innlegg minst 24 timer (lang latens før ARDS)'; grunn.push('symptomer eller funn etter eksponering'); }
+      else { tid = 'Observer i sykehus minst 12 timer'; grunn.push('lite vannløselig gass, foreløpig uten symptomer'); tiltak.push('Hjem etter 12 t hvis røntgen thorax, klinikk og blodgass er normale. Unngå trening i minst 24 timer, åpen retur'); }
+      tiltak.push('Røntgen thorax daglig så lenge pasienten er innlagt');
+    } else if(e === 'hoy'){
+      if(sy && (un || ob || lob)){ tid = 'Innlegg minst 24 timer'; grunn.push('symptomer med funn'); }
+      else if(sy){ tid = 'Minst 24 timer i sykehus ved symptomer. Ved bare lette plager: 6–12 timer med røntgen thorax og blodgass'; grunn.push('symptomer'); }
+      else { tid = 'Kan observeres hjemme. Ved tvil: 6–12 timer i sykehus med røntgen thorax og blodgass'; grunn.push('ingen eller beskjedne symptomer'); }
+      tiltak.push('Unngå trening i minst 24 timer, åpen retur');
+    } else {
+      tid = 'Innlegg 24 timer'; grunn.push('usikker gass: fare for forsinkede lungesymptomer');
+    }
+    if(lob && e !== 'co' && !/24/.test(tid)){ tid = 'Innlegg 24 timer'; grunn.push('bevissthetstap'); }
+    const varsler = [];
+    if(la !== null && la > 10) varsler.push('<strong>Laktat ' + String(la).replace('.',',') + ':</strong> sterk mistanke om cyanid. Gi hydroksokobalamin (Cyanokit) 5 g i.v. nå.');
+    else if(la !== null && la > 4 && (co === null || co < 15)) varsler.push('Laktat høy i forhold til COHb: tenk cyanid.');
+    const hbo = [];
+    if(co !== null && co > 25) hbo.push('COHb over 25 %');
+    if(gr && co !== null && co > 12) hbo.push('gravid med COHb over 12 %');
+    if(lob && co !== null && co > 10) hbo.push('bevissthetstap med forhøyet COHb');
+    if(hbo.length) varsler.push('<strong>Vurder trykkammer (HBO):</strong> ' + hbo.join(', ') + '. Kontakt bakvakt lunge og hyperbarvakt.');
+    if(co !== null && co > 3) tiltak.unshift('100 % oksygen på maske med reservoar til COHb er normalisert');
+    if(ob) tiltak.unshift('Bronkodilatator på forstøver, vurder inhalasjonssteroid');
+    r.innerHTML = '<strong>' + tid + '</strong><br><span class="fotnote">Grunnlag: ' + grunn.join(', ') + '. ' + (e==='co'||e==='ukjent' ? 'EQS 26735' : 'EQS 28260') + '.</span>' +
+      (varsler.length ? '<div class="obs" style="margin:.5rem 0">' + varsler.join('<br>') + '</div>' : '') +
+      (tiltak.length ? '<ul>' + tiltak.map(x => '<li>' + x + '</li>').join('') + '</ul>' : '');
+  }
+  k.addEventListener('change', obs); k.addEventListener('input', obs); obs();
+})();
+</script>
+</body>
+</html>
